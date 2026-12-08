@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v1.12.13 (2026-12-08)
+
+Patch release, 8 December 2026 (KST): a same-day correction of law, on Michael Paik's ruling of that day. The book misstated when, and to what, the revised Product Liability Directive (Directive (EU) 2024/2853) applies. Prepared with Claude, approved by Michael Paik.
+
+- **Chapter 3, European Union status box, and Chapter 14, the evidence pipeline paragraph.** Both said the Directive applies to products "placed on the market after 9 December 2026". Article 2(1) covers products placed on the market or put into service after 8 December 2026. The day was changed from 9 to 8 December by a corrigendum (OJ L, 2026/90364, 7 May 2026); "or put into service" was in the Directive from the start and the book had omitted it. Read on 8 December 2026 in the consolidated text at https://eur-lex.europa.eu/eli/dir/2024/2853/eng. The Chapter 3 verification note records the re-verification of this sentence only.
+- **`PLAN-v1.13.md`, item 3:** the same correction.
+- **Not changed:** the Master Reference and the Checklist, dated editions, which state only the transposition deadline. That is still 9 December 2026 (Article 22(1)), as is the date from which Directive 85/374/EEC is repealed (Article 21).
+- `manuscript/` regenerated with `split_markdown.py` at the 240,000-byte ceiling, verified to rebuild the manuscript byte for byte. README (masthead, Status, How to Cite) and `CITATION.cff` to 1.12.13, in lockstep. The Korean edition carries the same correction in v0.3.4.
+
 ## v1.12.12 (2026-12-08)
 
 Patch release, 8 December 2026 (KST): one section added to Chapter 13, *Do Not Psychoanalyze the Agent*, on Michael Paik's rulings of that day. It grew out of his LinkedIn reply of 8 December 2026 and opens with its line, that agents should be judged by their actions, not psychoanalyzed. No doctrine is added or varied. Prepared with Claude, approved by Michael Paik.
