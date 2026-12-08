@@ -137,6 +137,24 @@ These are old controls in new packaging. They are also the controls most often s
 
 Informed Intent is the discipline that makes the mental-model gap visible before deployment rather than after. What is being decided. Who is affected. What inputs will the user actually present. What outputs will the system actually produce. What does the user assume the system can do that it cannot. What does the system assume the user knows that the user does not. What signal must be carried at the boundary so that the user can act under accurate expectations rather than under generous ones. If those answers are not on paper before the system enters the workflow, the deployment is operating on the designer’s mental model alone, and the user’s mental model will produce the surprises.
 
+## Do Not Psychoanalyze the Agent
+
+Agents should be judged by their actions, not psychoanalyzed.
+
+When a system does something its owner did not expect, the first instinct is to ask what it was thinking. Current systems will oblige with an answer. The answer is worth reading, and it is not a confession. In a 2025 study, Anthropic researchers planted hints in multiple-choice questions and examined the cases in which the hint changed the model’s answer. On average, Claude 3.7 Sonnet acknowledged the hint in its written reasoning 25 percent of the time and DeepSeek R1 39 percent (Chen et al. 2025, section 3). The models are older now and the setting was narrow: the hints were easy to use without any written reasoning. The authors’ conclusion is measured. Reading the reasoning is a promising way to notice unintended behavior and is not reliable enough to rule it out. An investigator would call that a lead.
+
+Conduct is easier to establish. A model does not act. It asks. It fills in a structured request, and the software around it decides whether to run that request. Model and software together are the agent, and the place where the decision to run is made is the place where every request can be recorded, including the ones that were refused.
+
+The law’s name for what the psychoanalyst is looking for is mens rea, and even the criminal law does not need to find it in the instrument. Under 18 U.S.C. § 2(b), a person who willfully causes an act to be done that would be an offense if he had done it himself is punishable as a principal. The revision notes explain that this reaches a person who acts through “an innocent agent or instrumentality”. Applying that structure to an AI agent is this book’s inference and not a holding. The structure is still instructive. The mind that matters belongs to the person who set the instrument in motion. Informed Intent puts that person’s side of the matter on the record before the run: the purpose, the authority, the boundaries and the exit.
+
+Most of the harm will not be willful. Negligence asks whether reasonable care was taken, and it asks people. In March 1928 two tugs lost coal barges in a gale off the New Jersey coast. Radio receivers would have brought them the warning. There were receivers on board, but they were the masters’ own, they were not in working order and the owner had neither supplied nor supervised them. The trade had not generally adopted such sets. That was no answer. A whole calling, Judge Learned Hand wrote, “may have unduly lagged in the adoption of new and available devices”, and the tugs were held liable (*The T.J. Hooper*, 60 F.2d 737, 739–40 (2d Cir. 1932)). It is an admiralty case about seaworthiness, and it is offered here as an analogy. The log, the permission check and the stop are the receiving set. An enterprise that leaves them to the enthusiasm of individual users has put the masters’ radios on board and called it equipment.
+
+Care has to be shown, and a file alone does not show that anyone understood it. The Whiteboard Test does that work (Slow AI Kitchen, Step 9). The named human stands at a blank board and explains to another human what was authorized, how it was checked and why it was released, including what was tried and rejected, with no model in the room. The listener must come prepared to interrupt. The test proves understanding and nothing more: a person can pass it and still have been careless. A person who cannot pass it will struggle to show that the Knowledge condition of Chapter 9 was ever met, whatever the file says.
+
+Two limits belong with the argument. The record cuts both ways. A file showing that the owner knew of a failure mode and did nothing is the claimant’s first exhibit, which is a reason to act on what the file says and no reason to keep a thinner one. And Final Liability names the human who answers inside the organization. It does not decide whom a court will hold liable, which is often the enterprise.
+
+The inquiry after an incident therefore runs in order. What did the agent ask to do, and what was it allowed to do. What did the human who authorized it intend, on the record, before it ran. What care was taken, and can that human stand up and explain it. None of these questions requires the agent to lie on the couch.
+
 ## Who Signs for What the Agent Does
 
 The doctrines this book uses cohere here, because the chapter has reached the point at which they have to.
@@ -156,6 +174,8 @@ The questions that follow from this are not new. Who has signed for the deployme
 The chapter has named what the agent structurally lacks, a reputation to lose, and therefore the disciplining force that reputation supplies on the human side of every agency.
 
 The chapter has read Moffatt v. Air Canada and the law of public callings to show that the deploying organization, not the tool, holds the duty.
+
+The chapter has set the order of inquiry after an incident: what the agent asked to do and was allowed to do, what the authorizing human intended on the record and what care was taken, which the Whiteboard Test asks that human to explain.
 
 The chapter has identified the mechanisms that remain when reputation is absent from one side, the contract, the documentation and the named human, built before the reliance lands rather than after.
 

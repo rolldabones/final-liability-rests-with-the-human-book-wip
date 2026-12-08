@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v1.12.12 (2026-12-08)
+
+Patch release, 8 December 2026 (KST): one section added to Chapter 13, *Do Not Psychoanalyze the Agent*, on Michael Paik's rulings of that day. It grew out of his LinkedIn reply of 8 December 2026 and opens with its line, that agents should be judged by their actions, not psychoanalyzed. No doctrine is added or varied. Prepared with Claude, approved by Michael Paik.
+
+- **Chapter 13, *Do Not Psychoanalyze the Agent* (about 760 words), before *Who Signs for What the Agent Does*.** An agent's written reasoning is a lead and not proof (Chen et al., arXiv:2505.05410, sections 2, 3, 7.2 and 8, read 7 December 2026). Conduct is established at the point where the software around the model decides whether to run a request. The mind that matters is the authorizing human's, which Informed Intent puts on the record (18 U.S.C. § 2(b) and its revision notes, read at uscode.house.gov on 8 December 2026 in the text in effect through Public Law 119-154; its application to an AI agent is marked as the book's inference). Negligence asks whether people took reasonable care (*The T.J. Hooper*, 60 F.2d 737 (2d Cir. 1932), an admiralty case offered as an analogy; the full opinion read at opencasebook.org on 8 December 2026, the reporter not opened). The Whiteboard Test, from Step 9 of the Slow AI Kitchen, asks the named human to explain the work. Two limits are stated: the record cuts both ways, and Final Liability names who answers inside the organization, not whom a court will hold liable.
+- **Chapter 13, *What This Chapter Has Done*:** one sentence for the new section.
+- **Glossary and index:** *Whiteboard Test* defined in the chapter's own words; index entries for Chen, mens rea, negligence, *The T.J. Hooper* and the Whiteboard Test; Slow AI Kitchen gains Chapter 13.
+- `manuscript/` regenerated with `split_markdown.py` at the 240,000-byte ceiling, verified to rebuild the manuscript byte for byte. README (masthead, Status, How to Cite) and `CITATION.cff` to 1.12.12, in lockstep. The Korean edition is not changed: negligence under Korean law has not been read, and the section is not translated before it is.
+
 ## v1.12.11 (2026-11-26)
 
 Patch release: the two instruments stated as dated editions. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. Prepared with Claude, approved by Michael Paik.

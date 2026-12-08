@@ -107,6 +107,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 | **Validity** | Validity asks something harder: whether the specific interpretation being placed on those outputs in the specific deployment context is justified. | Chapter 21 |
 | **Weak governance, risk management and compliance (weak GRC)** | functions whose authority is procedural rather than substantive, whose evidence base is documentary rather than operational and whose ability to stop a deployment depends on permissions they do not actually hold | Chapter 4 |
 | **WEIRD** | massively skewed toward what researchers in cross-cultural psychology call WEIRD populations: Western, Educated, Industrialized, Rich and Democratic. | Chapter 10 |
+| **Whiteboard Test** | The named human stands at a blank board and explains to another human what was authorized, how it was checked and why it was released, including what was tried and rejected, with no model in the room. | Chapter 13 |
 | **Workslop** | It describes AI-generated work that is highly polished but inaccurate or lacking substance | Chapter 15 |
 | **Wow and flutter** | Wow and flutter are measured speed defects in analog playback equipment: wow the slow drift, flutter the rapid instability. | Chapter 11 |
 | **Wrapper thinking** | Many organizations want to believe that they can place a conversational layer over existing systems, expose an interface, connect an agent or add a protocol adapter and declare themselves ready. | Chapter 2 |
@@ -148,6 +149,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
   - Harmonizing AI Guidance, 6
   - Self-Assess and Define, 6
 - Change management, 5, 8, 14, 19, 21, 22, App D, App F
+- Chen, Yanda, 13
 - Clock and stopwatch, 8
 - Colorado AI Act, 3
   - Chatbot Safety Act, 3
@@ -272,11 +274,13 @@ The glossary gives each defined or load-bearing term as the book states it, in t
   - New York State Comptroller audit, 3, 22
 - Marcus Aurelius, E
 - Medical materialism, 21
+- Mens rea, 13
 - MITRE ATLAS, 21, 22
 - *Moffatt v. Air Canada*, 13
 - Moskowitz, Howard, E
 - Naur, Peter, 17
 - Negative proof problem, 15, 20
+- Negligence, 13, 15
 - NIST AI 800-4, 21, 22
 - NIST AI Risk Management Framework, 3, 12, 21, 22, App H, App K
   - Generative AI Profile, 12
@@ -312,11 +316,12 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - Slow AI, P, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 17, 18, 20, 21, 22, C, E, App H, App K, App L, App N
   - misreadings, 5, 6
   - Why Slow AI essay, 1, 21, E, App H
-- Slow AI Kitchen, 22
+- Slow AI Kitchen, 13, 22
 - SOC 2, 5, 18
 - Stanford AI Index, 11
 - Stoicism, E
 - Suno, P
+- *T.J. Hooper, The*, 13
 - TEVV, 9, 19, 21, 22, App D, App E
 - Texas Responsible Artificial Intelligence Governance Act, 3
 - Three Lines Model, 6, 8, 14, 16, C, App D, App E
@@ -331,6 +336,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - Validity, 12, 21, 22
 - Vectara, 11
 - WEIRD, 10
+- Whiteboard Test, 13
 - Workslop, 15
 - Wow and flutter, 11
 - Wrapper, 2, 3, C
