@@ -55,6 +55,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 | **Governance test** | For every AI system an organization deploys, three questions must be answerable with documented evidence rather than assertion. | Chapter 1 |
 | **Gradual erosion** | The slow accumulation of small misalignments, each individually defensible, each moving slightly further from human intent than the last, none dramatic enough to trigger decisive response. | Appendix H |
 | **GRCnext™** | a doctrine of optionality as executable governance | Chapter 4 |
+| **Harness (the organization as)** | The agent is a process to be harnessed, and the organization is the harness. | Chapter 15 |
 | **Human-in-Command (HIC)** | Human-in-Command (HIC) applies where humans retain overall control of the AI system, including the ability to decide on deployment, modify objectives and shut down the system, but are not necessarily involved in individual output decisions. | Chapter 14 |
 | **Human-in-the-Loop (HITL)** | Human-in-the-Loop (HITL) requires a qualified human to review and approve each individual AI output or decision before it takes effect. | Chapter 14 |
 | **Human-on-the-Loop (HOTL)** | Human-on-the-Loop (HOTL) requires a qualified human to actively monitor AI outputs in real time, retaining the practical ability and authority to intervene and override. | Chapter 14 |
@@ -68,6 +69,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 | **Justified trust** | Justified trust is the condition that obtains when the user grants trust because the system is trustworthy, rather than because the user has not yet been disappointed. | Chapter 6 |
 | **Kennenlernen** | In ordinary use it means to get to know a person, a place, a subject or a practice. | Chapter 9 |
 | **Lamp, bench and seal** | The lamp examines intent. The bench tempers the work. The seal binds the name. | Conclusion |
+| **Lean AI** | Lean AI, the practice that follows Slow AI in the author’s companion work, says what the driver must be able to hold: the definition of done and the power to stop. | Chapter 15 |
 | **Liability architecture** | The multi-tiered organizational structure is not primarily a workflow efficiency design. It is a liability architecture. | Chapter 10 |
 | **Living theory of the obligation** | The contract is the living theory of the obligation, held by the people who negotiated it and the people who administer it | Chapter 17 |
 | **Medical materialism** | Medical materialism was his term for the move that dismisses an experience by naming its mechanism | Chapter 21 |
@@ -124,7 +126,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - AI GRC Master Reference (Appendix J), 1, 3, 5, 17, 18, 19, 21, App D, App E, App F
 - AI Incident Database, 11
 - AI Liability Directive, 3
-- Anthropic, P, 21
+- Anthropic, P, 15, 21
 - Apollo Research, App H
 - Apparent authority, 11
 - Approve, Communicate and Deploy, 8
@@ -171,7 +173,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - Double governance problem, 10
 - Due diligence and due care, P, 1, 2, 5, 10, 14, 17, 18, 19, 21, 22, App D, App F, App N
 - Equilar, 15
-- EU AI Act, 1, 3, 5, 13, 14, 17, 19, 20, 21, 22, App D, App E, App F, App H
+- EU AI Act, 1, 3, 5, 13, 14, 15, 17, 19, 20, 21, 22, App D, App E, App F, App H
   - Annex III, 3, 19, App E, App F
   - Annex IV, 19
   - Article 5, 3, App E
@@ -198,6 +200,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - Five authorizer conditions, 1, 5, 6, 8, 9, 11, 12, 17, 18, App N
 - Force multiplier, 2, 14, 19, E
 - ForHumanity CORE, 21, 22
+- Freehand (Zeng et al.), 15
 - Fruit of the poisonous tree, 21
 - Fundamental Rights Impact Assessment (FRIA), 1, 5, 19, 20, App D, App E, App F
 - Galbraith, John Kenneth, 14, E, App H
@@ -223,6 +226,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
   - severe-but-plausible scenarios, App L
   - switches, 4, 5, 6, App L
 - Hall, Edward T., 10
+- Harness, the organization as, 15
 - Harvard Law School Forum on Corporate Governance, 15
 - Hofstede, Geert, 10
   - Individualism versus Collectivism, 10
@@ -270,13 +274,15 @@ The glossary gives each defined or load-bearing term as the book states it, in t
   - KRW 30 million fine cap, 3
 - Korea Personal Information Protection Act, 17
 - Lamp, bench and seal, C
+- Lean AI, 15
 - Local Law 144 (New York City), 3, 22
   - New York State Comptroller audit, 3, 22
 - Marcus Aurelius, E
+- Martin, Lance, 15
 - Medical materialism, 21
 - Mens rea, 13
 - MITRE ATLAS, 21, 22
-- *Moffatt v. Air Canada*, 13
+- *Moffatt v. Air Canada*, 13, 15
 - Moskowitz, Howard, E
 - Naur, Peter, 17
 - Negative proof problem, 15, 20
@@ -302,7 +308,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - Raji, 13
 - Red Barchetta (Rush), C
 - Redundancy, 15
-- Restatement (Third) of Agency, 11, App F
+- Restatement (Third) of Agency, 11, 15, App F
 - Roh, Jeong-Ho, 10
 - Running the governance, 6, 7, 8, 16
 - Satisficing, E
@@ -313,7 +319,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - Shadow AI, 14, 20, App E
 - Shipbuilding, 1, 22
 - Sign-for, 6, 7, 8, 12, 13, 16, App H, App L
-- Slow AI, P, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 17, 18, 20, 21, 22, C, E, App H, App K, App L, App N
+- Slow AI, P, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 17, 18, 20, 21, 22, C, E, App H, App K, App L, App N
   - misreadings, 5, 6
   - Why Slow AI essay, 1, 21, E, App H
 - Slow AI Kitchen, 13, 22

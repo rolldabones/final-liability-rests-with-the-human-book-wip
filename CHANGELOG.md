@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v1.12.14 (2026-12-12)
+
+Patch release, 12 December 2026 (KST): one section added to Chapter 15, *The Organization Is the Harness*, on Michael Paik's rulings of 23 November 2026 (item 1), 7 December 2026 (wording rules a to d) and 10 December 2026 (ruling 3), drafted and approved on 12 December 2026, and released the same night on his ruling, ahead of the block of 1 February 2027. It is built from his LinkedIn post of 23 November 2026. No doctrine is added or varied. Prepared with Claude, approved by Michael Paik.
+
+- **Chapter 15, *The Organization Is the Harness* (about 880 words), after *From Diagnosis to Architecture*.** The same question as in the agency chain above it, a different mechanism: agency is a relationship between persons (Restatement (Third) of Agency § 1.01, black letter read 12 December 2026); *Moffatt v. Air Canada* by cross-reference to Chapter 13; the EU AI Act puts the duties on the deployer (Regulation (EU) 2024/1689, Article 3(1) and (4), read at EUR-Lex on 12 December 2026). The agent is a process to be harnessed and the organization is the harness; governance, risk management and compliance specifies it. Evidence that models absorb the software half while the control half stays outside: Lance Martin, "Unhobbling agent harnesses," claude.dev, 8 December 2026 (read in full on 12 December 2026; the 80 percent figure scoped to coding evaluations), and Zeng et al., "Freehand," arXiv:2612.02442 v2 (abstract and the host-boundaries sentence of section 1 read on 12 December 2026). The board conclusion is stated as an inference. The lag paragraph and the place of Slow AI, Lean AI and Final Liability on the harness close the section.
+- **Chapter 15, *What This Chapter Has Done*:** one sentence for the new section.
+- **Glossary and index:** *Harness (the organization as)* and *Lean AI* defined in the chapter's own words; index entries for Freehand, the harness, Lean AI and Martin; Chapter 15 added to Anthropic, the EU AI Act, *Moffatt v. Air Canada*, the Restatement (Third) of Agency and Slow AI.
+- `manuscript/` regenerated with `split_markdown.py` at the 240,000-byte ceiling, verified to rebuild the manuscript byte for byte. README (masthead, Status, How to Cite) and `CITATION.cff` to 1.12.14, in lockstep. The Korean edition is not changed: the section is not translated before Michael's line review, as for v1.12.12.
+
 ## v1.12.13 (2026-12-08)
 
 Patch release, 8 December 2026 (KST): a same-day correction of law, on Michael Paik's ruling of that day. The book misstated when, and to what, the revised Product Liability Directive (Directive (EU) 2024/2853) applies. Prepared with Claude, approved by Michael Paik.
