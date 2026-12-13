@@ -7,7 +7,7 @@
 
 **Son-U Michael Paik**
 
-CEO, GRC Solutions Korea
+Founder, GRC Solutions Korea
 
 # Table of Contents
 

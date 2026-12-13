@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v1.12.15 (2026-12-13)
+
+Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his title at GRC Solutions Korea is Founder, not CEO. No change to the analysis. Prepared with Claude, approved by Michael Paik.
+
+- **`README.md` masthead:** "CEO, GRC Solutions Korea." now reads "Founder, GRC Solutions Korea."
+- **`Final_Liability_Rests_with_the_Human.md`, three lines:** the title page, the Appendix H byline ("Son-U Michael Paik \| Founder, GRC Solutions Korea") and the Appendix H sign-off now read "Founder, GRC Solutions Korea" in place of "CEO, GRC Solutions Korea".
+- **`manuscript/`:** the two parts that carry those lines (`00-table-of-contents.md`, `29-appendix-h-why-slow-ai.md`) change exactly as the source; no other part changes and no size in the reading index changes.
+- README masthead, the edition history line and How to Cite, and `CITATION.cff`, to 1.12.15, in lockstep. Both instruments, `master-reference/` and `LICENSE.md` are unchanged byte for byte. The Korean edition carries the same correction in v0.3.6.
+
 ## v1.12.14 (2026-12-12)
 
 Patch release, 12 December 2026 (KST): one section added to Chapter 15, *The Organization Is the Harness*, on Michael Paik's rulings of 23 November 2026 (item 1), 7 December 2026 (wording rules a to d) and 10 December 2026 (ruling 3), drafted and approved on 12 December 2026, and released the same night on his ruling, ahead of the block of 1 February 2027. It is built from his LinkedIn post of 23 November 2026. No doctrine is added or varied. Prepared with Claude, approved by Michael Paik.

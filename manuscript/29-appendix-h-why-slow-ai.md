@@ -7,7 +7,7 @@
 
 *On governance, countervailing power and the conditions under which AI accountability remains possible*
 
-Son-U Michael Paik \| CEO, GRC Solutions Korea
+Son-U Michael Paik \| Founder, GRC Solutions Korea
 
 **Governance has a speed problem. AI does not.**
 
@@ -175,7 +175,7 @@ Slow AI gives them the record they need to do it. It is a precondition, not a sp
 
 *Son-U Michael Paik*
 
-CEO, GRC Solutions Korea
+Founder, GRC Solutions Korea
 
 **Citation**
 
