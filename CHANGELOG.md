@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v1.12.16 (2026-12-15)
+
+Title correction, on Michael Paik's instruction of 15 December 2026 (KST): the Korean AI statute's English title "...and the Establishment of a Foundation for Trust" now reads "...and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute (KLRI), read on 15 December 2026 (KST) at elaw.klri.re.kr, the same correction as ai-governance-for-boards v1.9.3. No statement of the law changes. Prepared with Claude, approved by Michael Paik.
+
+- **`Final_Liability_Rests_with_the_Human.md`, two lines:** the Republic of Korea citation box (Chapter 3) and the auditor's-questions paragraph (Chapter 5).
+- **`manuscript/`:** the two parts that carry those lines (`04-chapter-3-the-compliance-theater-problem.md`, `06-chapter-5-you-cannot-audit-what-you-cannot-slow-down.md`) change exactly as the source; no size in the reading index changes.
+- **`AI_GRC_Master_Reference_v7_16.md`, two lines (C5 and the Republic of Korea section), and the two `master-reference/` parts that carry them:** the Master Reference stays the dated edition v7.16 and does not re-version, as the Primer's byline correction did in slow-ai-kitchen v3.13.2.
+- README masthead, the edition history line and How to Cite, and `CITATION.cff`, to 1.12.16, in lockstep. The Korean edition carries the same correction in v0.3.7.
+
 ## v1.12.15 (2026-12-13)
 
 Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his title at GRC Solutions Korea is Founder, not CEO. No change to the analysis. Prepared with Claude, approved by Michael Paik.
