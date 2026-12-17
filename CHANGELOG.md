@@ -2,6 +2,20 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v1.13.0 (2026-12-18)
+
+Minor release: new material in the Preface and Chapters 17, 18, 20 and 21, on Michael Paik's rulings of 17 December 2026 (KST), the book's part of the integration of his AI governance reference work. No doctrine, chapter title or argument changes; each addition is a worked case, a source or a working rule placed in the chapter whose argument it serves. None of the deferred items in `PLAN-v1.13.md` ships here; that plan keeps its list. Prepared with Claude, approved by Michael Paik.
+
+- **Preface, "A note on where this began":** one sentence pointing to *The Goalie and the Toolbox* (AI Governance Academy), where the ten tools are brought up to date for AI, so the book does not repeat them.
+- **Chapter 17, "What the Clause Should Say":** one paragraph: the vendor's indemnity is only as good as the upstream model terms it rests on (OpenAI Services Agreement, section 4.3, as the example), so the drafter reads them first, names the model and requires notice of change.
+- **Chapter 18, new section "The Clocks the Public Buyer Has Already Set":** OMB Memorandum M-25-22 (3 April 2025) and M-26-04 (11 December 2025) read as clocks, and translated into the change clock, the test clock, the switch and the exit clock a private buyer should ask for.
+- **Chapter 20, new section "A Statement the Board Can Rely On":** a constructed board statement on a biometric system's error rates, modeled on the testing duty in the Federal Trade Commission's 2024 stipulated order against Rite Aid (Provision III.D.7), with every figure computed by script (Wilson intervals; two-sided Fisher's exact tests).
+- **Chapter 21:** a new section, "Ranking the Evidence" (ISAE 3000 (Revised) paragraphs A108, A138 and A148; the Rite Aid order, Provision IX.D; 11 CCR 7122(d); NIST SP 1270, section 3.2.1); and three paragraphs in "Auditing AI Systems: What Independence Requires": how access decides which conclusion is possible (ISAE paragraphs 26 and 66, A156), the choice of conclusion on a constructed bias audit (figures computed by script) and what the auditor's file must hold (ISAE paragraphs 79 and 80).
+- **"What This Chapter Has Done"** in Chapters 17, 18, 20 and 21 each gain one sentence for the addition.
+- **Glossary:** Change clock, Evidence hierarchy and Scope limitation, each quoting the book's own sentence. **Index:** eight new entries; GRCnext™ gains Chapter 18.
+- **`manuscript/`:** regenerated with `split_markdown.py` (`--title "Final Liability Rests with the Human" --max-bytes 240000`, run beside the monolith); the unedited v1.12.16 monolith was first shown to reproduce the existing parts byte for byte, and the new parts were verified to rebuild the monolith (900,566 bytes). Seven files change: the Preface, Chapters 17, 18, 20 and 21, the glossary and index part and the reading index.
+- README masthead, the edition history line and How to Cite, and `CITATION.cff`, to 1.13.0, in lockstep. Every source was read at its primary text on 17 or 18 December 2026 (KST). The Korean edition does not yet carry these additions.
+
 ## v1.12.16 (2026-12-15)
 
 Title correction, on Michael Paik's instruction of 15 December 2026 (KST): the Korean AI statute's English title "...and the Establishment of a Foundation for Trust" now reads "...and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute (KLRI), read on 15 December 2026 (KST) at elaw.klri.re.kr, the same correction as ai-governance-for-boards v1.9.3. No statement of the law changes. Prepared with Claude, approved by Michael Paik.

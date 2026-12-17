@@ -134,6 +134,8 @@ Two of those connections are close enough to state as lineage. The handbook alre
 
 Ten Tools had an older sibling. In 2008, after STX, I wrote *Building the Global Legal Function at Korean Conglomerates*, a handbook on how Korean multinationals could establish a global legal and compliance function, and I released it for anyone to copy and pass on. It took legal risk through identification, diagnosis by interview and document review, mitigation by prevention and triage, and management in-house, with the people and the political support the function needs to survive. Its opening image was the legal department as the company’s goalie. Ten Tools taught the lawyer; the earlier handbook designed the department.
 
+The ten tools are still in use. I brought them up to date for AI, one tool at a time, in *The Goalie and the Toolbox*, which the AI Governance Academy publishes, and this book does not repeat them.
+
 I will not claim more than that. An old handbook did not forecast a new doctrine, and I am wary of reading one back into the other. The point is simpler, and it is the point of this whole book. The problem has not changed. The named human, the recorded decision and the preserved evidence were the work before these tools arrived, and they are the work now.
 
 **Final Liability rests with the Human.**

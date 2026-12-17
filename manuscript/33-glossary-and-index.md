@@ -21,6 +21,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 | **Authority gap** | The governance, risk management and compliance function in most organizations does not have the authority to refuse a deployment on operational grounds. | Chapter 4 |
 | **Bliss point** | It is the consumption bundle at which utility is maximized, the point beyond which more of something makes you worse off rather than better. | Epilogue |
 | **Caremark oversight duty** | directors may be liable if they fail to make a good-faith effort to implement and oversee corporate information and reporting systems | Chapter 15 |
+| **Change clock** | The change clock strikes before a new version goes live, not after the customer notices that behavior has moved: notice, a test window on the customer's own data, the right to stay on the current version for a stated period and the right to reject a change that falls below the agreed standard. | Chapter 18 |
 | **Clock (operating cadence)** | The clock is the sustained cadence of monitoring, re-validation, scope review, change management and exit-condition surveillance that runs from deployment until the system is retired. | Chapter 8 |
 | **Compliance by design** | It treats law and ethics as part of design, development and operational protocol. | Chapter 12 |
 | **Compliance capital** | Call it compliance capital: the value that accumulates when governance work is done before it is required rather than after it is demanded. | Chapter 2 |
@@ -38,6 +39,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 | **Due care** | Due care is the ongoing standard of conduct that governs the system’s operation after deployment | Chapter 21 |
 | **Due diligence** | Due diligence is the structured investigation an organization must conduct before a consequential decision | Chapter 21 |
 | **Epistemic and normative authority** | Epistemic authority is the practical power to shape what counts as relevant knowledge. Normative authority is the practical power to shape what ought to be done. | Chapter 12 |
+| **Evidence hierarchy** | An evidence hierarchy is the order of weight in which an auditor ranks what it relies on, from its own results on the system down to management's assurances. | Chapter 21 |
 | **Evidence pack** | An Evidence Pack is a structured folder or record that makes execution auditable. | Appendix L |
 | **Evidence pipeline** | It is the set of logging, monitoring, review and retention practices that together produce the evidentiary record the organization needs to demonstrate that governance operated. | Chapter 14 |
 | **Exception report** | the exception report identifies the moments when the governance mechanism was actually tested: the conditions that fell outside the system’s defined scope and required human intervention. | Chapter 21 |
@@ -88,6 +90,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 | **Running the governance** | Running it means deciding whether and how the enterprise can act in the first place, and keeping that decision true as the systems change. | Chapter 16 |
 | **Satisficing** | They search until they find a solution that is good enough and stop. | Epilogue |
 | **Scope (first control)** | The first control is the boundary inside which the system is authorized to operate. | Chapter 6 |
+| **Scope limitation** | A restriction that arrives after acceptance is a scope limitation, which ends in a qualified conclusion, a disclaimer or withdrawal where that is permitted, unless an alternative procedure gives sufficient evidence. | Chapter 21 |
 | **Serious incident** | an incident or malfunctioning that directly or indirectly leads to the death of a person or serious harm to health | Appendix F |
 | **Service Dossier** | A Service Dossier is the core proof unit of GRCnext™. | Appendix L |
 | **Services** | A service is an outcome delivered to customers, staff or partners. It is not a team and not a system. | Appendix L |
@@ -142,6 +145,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - Bliss point, E
 - Block, 15
 - Bryson, Diamantis and Grant, 13
+- California cybersecurity audit regulations (11 CCR 7122), 21
 - Caremark oversight doctrine, 15
   - *In re The Boeing Co. Derivative Litigation* (2021 and 2026), 15
   - *Los Angeles City Employees’ Retirement System v. Sanford*, 15, 20
@@ -185,6 +189,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
   - Article 50, 3, App E
   - Article 73, 20, App D, App F
   - Article 85, 13, 17, 18
+- Evidence hierarchy, 21
 - Evidence pipeline, 3, 4, 5, 6, 7, 8, 12, 14, 16, 20, 21, C, App E
 - Exception reports, 1, 3, 21, 22
 - Executive Order of 11 December 2025, 3
@@ -212,10 +217,11 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - General Counsel, 7, 12, 16, 22, App E, App N
 - Glass Lewis, 15
 - GLOBE study, 10
+- *Goalie and the Toolbox, The*, P
 - Governance gap, 1, 2, 4, 6, 7, 10, 14, 19, App E
 - Governance test, 1, 22, App N
 - GRC Workbook (Appendix M), 1, 6, 22, App D
-- GRCnext™, 1, 4, 5, App L
+- GRCnext™, 1, 4, 5, 18, App L
   - evidence pack, 4, App L
   - exits, 4, 5, App L
   - impact tolerance, App L
@@ -292,7 +298,10 @@ The glossary gives each defined or load-bearing term as the book states it, in t
   - Generative AI Profile, 12
   - GOVERN function, 12, 21, App H
   - MEASURE function, 21
+- NIST SP 1270, 21
 - Noses In, Fingers Out, 15
+- OMB Memorandum M-25-22, 18
+- OMB Memorandum M-26-04, 18
 - OpenAI, P, App H
 - Operational catechism, 4, 5, 11, C, App N
 - OWASP Top 10, 21, 22
@@ -309,12 +318,14 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - Red Barchetta (Rush), C
 - Redundancy, 15
 - Restatement (Third) of Agency, 11, 15, App F
+- Rite Aid order (Federal Trade Commission), 20, 21
 - Roh, Jeong-Ho, 10
 - Running the governance, 6, 7, 8, 16
 - Satisficing, E
 - Scheming, App H
   - deliberative alignment, App H
   - in-context scheming, App H
+- Scope limitation, 21
 - Seal (도장), 1, C
 - Shadow AI, 14, 20, App E
 - Shipbuilding, 1, 22

@@ -143,9 +143,17 @@ That is what a regulator can evaluate. That is what an auditor can assess. That 
 
 The quiet logic problem at the heart of AI assurance is that the most important evidence is evidence of process, not evidence of outcome. The guard shack taught me that the pipeline only covers what the organization imagined when it built the pipeline. Everything else is the hole. Organizations that understand this build pipelines that keep looking for the hole. Organizations that do not understand it build binders.
 
+## A Statement the Board Can Rely On
+
+The pipeline's last product is often one sentence in a board paper, and that sentence is where evidence most often turns back into assertion. Take a constructed case. A retailer runs a biometric alerting system in its stores, and its board, deciding whether to keep it running, receives this statement from the system's owner: in testing from 1 to 30 June 2027 under store conditions, with the consent of those tested, 41 of 5,000 alerts were verified as inaccurate, a rate of 0.82 percent, and the rate does not vary materially by group. The testing duty is modeled on the one in the stipulated order the Federal Trade Commission obtained against Rite Aid in 2024, which requires testing under conditions that materially replicate actual use, verification of outputs by evidence other than the system's own output, such as a government-issued identity document, and measurement of any statistically significant variation in the rate of inaccurate outputs across demographic groups.
+
+The owner's working papers break the 41 down. Group A: 22 inaccurate alerts of 3,600, or 0.61 percent. Group B: 12 of 1,100, or 1.09 percent. Group C: 7 of 300, or 2.33 percent. The second half of the sentence cannot stand. Group C's rate is nearly four times group A's, and a two-sided Fisher's exact test gives p = 0.005, so under almost any definition of "materially" the statement is wrong. Group B against group A gives p = 0.11: the data neither show nor rule out a difference of that size. Even the first half claims more precision than the test has, because a 95 percent interval on the overall rate runs from 0.61 to 1.11 percent.
+
+Four questions decide what the board can rely on. Was "materially" defined, with a metric, a comparison and a threshold, before the test was run? Was "verified inaccurate" decided by corroborating evidence, or by staff judgment, which would make the count an undercount of unknown size? Did the test conditions match the stores, the cameras, the lighting and the enrollment images actually in use? And can anyone outside the owner's team re-perform the verification on a sample? Without good answers, the honest version of the sentence is shorter: the first half, with its interval and its conditions stated, and a second half that says what the group results actually show. A board that keeps the system running on the original sentence has decided on an assertion, not on evidence, and the decision is still the board's to answer for.
+
 ## What This Chapter Has Done
 
-The chapter has stated the hard problem of assurance: you cannot prove that nothing happened, only that a system was built and operated so that something would have been caught.
+The chapter has stated the hard problem of assurance: you cannot prove that nothing happened, only that a system was built and operated so that something would have been caught. It has closed with one sentence in a board paper, to show how quickly evidence turns back into assertion when a claim outruns its test.
 
 The chapter has imported the assurance case, Goal Structuring Notation and the Design History File, and shown that the evidence pipeline is what discipline looks like under deployment pressure.
 
