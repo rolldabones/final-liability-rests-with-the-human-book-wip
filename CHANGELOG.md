@@ -2,9 +2,16 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v1.13.1 (2026-12-19)
+
+Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. The manuscript and both instruments are unchanged. A further December release, as an exception to one release per repository per month.
+
+- **`CHANGELOG.md`:** the credit line is removed from earlier entries, and one entry no longer names the model used.
+- README and `CITATION.cff` to v1.13.1.
+
 ## v1.13.0 (2026-12-18)
 
-Minor release: new material in the Preface and Chapters 17, 18, 20 and 21, on Michael Paik's rulings of 17 December 2026 (KST), the book's part of the integration of his AI governance reference work. No doctrine, chapter title or argument changes; each addition is a worked case, a source or a working rule placed in the chapter whose argument it serves. None of the deferred items in `PLAN-v1.13.md` ships here; that plan keeps its list. Prepared with Claude, approved by Michael Paik.
+Minor release: new material in the Preface and Chapters 17, 18, 20 and 21, on Michael Paik's rulings of 17 December 2026 (KST), the book's part of the integration of his AI governance reference work. No doctrine, chapter title or argument changes; each addition is a worked case, a source or a working rule placed in the chapter whose argument it serves. None of the deferred items in `PLAN-v1.13.md` ships here; that plan keeps its list.
 
 - **Preface, "A note on where this began":** one sentence pointing to *The Goalie and the Toolbox* (AI Governance Academy), where the ten tools are brought up to date for AI, so the book does not repeat them.
 - **Chapter 17, "What the Clause Should Say":** one paragraph: the vendor's indemnity is only as good as the upstream model terms it rests on (OpenAI Services Agreement, section 4.3, as the example), so the drafter reads them first, names the model and requires notice of change.
@@ -18,7 +25,7 @@ Minor release: new material in the Preface and Chapters 17, 18, 20 and 21, on Mi
 
 ## v1.12.16 (2026-12-15)
 
-Title correction, on Michael Paik's instruction of 15 December 2026 (KST): the Korean AI statute's English title "...and the Establishment of a Foundation for Trust" now reads "...and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute (KLRI), read on 15 December 2026 (KST) at elaw.klri.re.kr, the same correction as ai-governance-for-boards v1.9.3. No statement of the law changes. Prepared with Claude, approved by Michael Paik.
+Title correction, on Michael Paik's instruction of 15 December 2026 (KST): the Korean AI statute's English title "...and the Establishment of a Foundation for Trust" now reads "...and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute (KLRI), read on 15 December 2026 (KST) at elaw.klri.re.kr, the same correction as ai-governance-for-boards v1.9.3. No statement of the law changes.
 
 - **`Final_Liability_Rests_with_the_Human.md`, two lines:** the Republic of Korea citation box (Chapter 3) and the auditor's-questions paragraph (Chapter 5).
 - **`manuscript/`:** the two parts that carry those lines (`04-chapter-3-the-compliance-theater-problem.md`, `06-chapter-5-you-cannot-audit-what-you-cannot-slow-down.md`) change exactly as the source; no size in the reading index changes.
@@ -27,7 +34,7 @@ Title correction, on Michael Paik's instruction of 15 December 2026 (KST): the K
 
 ## v1.12.15 (2026-12-13)
 
-Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his title at GRC Solutions Korea is Founder, not CEO. No change to the analysis. Prepared with Claude, approved by Michael Paik.
+Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his title at GRC Solutions Korea is Founder, not CEO. No change to the analysis.
 
 - **`README.md` masthead:** "CEO, GRC Solutions Korea." now reads "Founder, GRC Solutions Korea."
 - **`Final_Liability_Rests_with_the_Human.md`, three lines:** the title page, the Appendix H byline ("Son-U Michael Paik \| Founder, GRC Solutions Korea") and the Appendix H sign-off now read "Founder, GRC Solutions Korea" in place of "CEO, GRC Solutions Korea".
@@ -36,7 +43,7 @@ Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his 
 
 ## v1.12.14 (2026-12-12)
 
-Patch release, 12 December 2026 (KST): one section added to Chapter 15, *The Organization Is the Harness*, on Michael Paik's rulings of 23 November 2026 (item 1), 7 December 2026 (wording rules a to d) and 10 December 2026 (ruling 3), drafted and approved on 12 December 2026, and released the same night on his ruling, ahead of the block of 1 February 2027. It is built from his LinkedIn post of 23 November 2026. No doctrine is added or varied. Prepared with Claude, approved by Michael Paik.
+Patch release, 12 December 2026 (KST): one section added to Chapter 15, *The Organization Is the Harness*, on Michael Paik's rulings of 23 November 2026 (item 1), 7 December 2026 (wording rules a to d) and 10 December 2026 (ruling 3), drafted and approved on 12 December 2026, and released the same night on his ruling, ahead of the block of 1 February 2027. It is built from his LinkedIn post of 23 November 2026. No doctrine is added or varied.
 
 - **Chapter 15, *The Organization Is the Harness* (about 880 words), after *From Diagnosis to Architecture*.** The same question as in the agency chain above it, a different mechanism: agency is a relationship between persons (Restatement (Third) of Agency § 1.01, black letter read 12 December 2026); *Moffatt v. Air Canada* by cross-reference to Chapter 13; the EU AI Act puts the duties on the deployer (Regulation (EU) 2024/1689, Article 3(1) and (4), read at EUR-Lex on 12 December 2026). The agent is a process to be harnessed and the organization is the harness; governance, risk management and compliance specifies it. Evidence that models absorb the software half while the control half stays outside: Lance Martin, "Unhobbling agent harnesses," claude.dev, 8 December 2026 (read in full on 12 December 2026; the 80 percent figure scoped to coding evaluations), and Zeng et al., "Freehand," arXiv:2612.02442 v2 (abstract and the host-boundaries sentence of section 1 read on 12 December 2026). The board conclusion is stated as an inference. The lag paragraph and the place of Slow AI, Lean AI and Final Liability on the harness close the section.
 - **Chapter 15, *What This Chapter Has Done*:** one sentence for the new section.
@@ -45,7 +52,7 @@ Patch release, 12 December 2026 (KST): one section added to Chapter 15, *The Org
 
 ## v1.12.13 (2026-12-08)
 
-Patch release, 8 December 2026 (KST): a same-day correction of law, on Michael Paik's ruling of that day. The book misstated when, and to what, the revised Product Liability Directive (Directive (EU) 2024/2853) applies. Prepared with Claude, approved by Michael Paik.
+Patch release, 8 December 2026 (KST): a same-day correction of law, on Michael Paik's ruling of that day. The book misstated when, and to what, the revised Product Liability Directive (Directive (EU) 2024/2853) applies.
 
 - **Chapter 3, European Union status box, and Chapter 14, the evidence pipeline paragraph.** Both said the Directive applies to products "placed on the market after 9 December 2026". Article 2(1) covers products placed on the market or put into service after 8 December 2026. The day was changed from 9 to 8 December by a corrigendum (OJ L, 2026/90364, 7 May 2026); "or put into service" was in the Directive from the start and the book had omitted it. Read on 8 December 2026 in the consolidated text at https://eur-lex.europa.eu/eli/dir/2024/2853/eng. The Chapter 3 verification note records the re-verification of this sentence only.
 - **`PLAN-v1.13.md`, item 3:** the same correction.
@@ -54,7 +61,7 @@ Patch release, 8 December 2026 (KST): a same-day correction of law, on Michael P
 
 ## v1.12.12 (2026-12-08)
 
-Patch release, 8 December 2026 (KST): one section added to Chapter 13, *Do Not Psychoanalyze the Agent*, on Michael Paik's rulings of that day. It grew out of his LinkedIn reply of 8 December 2026 and opens with its line, that agents should be judged by their actions, not psychoanalyzed. No doctrine is added or varied. Prepared with Claude, approved by Michael Paik.
+Patch release, 8 December 2026 (KST): one section added to Chapter 13, *Do Not Psychoanalyze the Agent*, on Michael Paik's rulings of that day. It grew out of his LinkedIn reply of 8 December 2026 and opens with its line, that agents should be judged by their actions, not psychoanalyzed. No doctrine is added or varied.
 
 - **Chapter 13, *Do Not Psychoanalyze the Agent* (about 760 words), before *Who Signs for What the Agent Does*.** An agent's written reasoning is a lead and not proof (Chen et al., arXiv:2505.05410, sections 2, 3, 7.2 and 8, read 7 December 2026). Conduct is established at the point where the software around the model decides whether to run a request. The mind that matters is the authorizing human's, which Informed Intent puts on the record (18 U.S.C. § 2(b) and its revision notes, read at uscode.house.gov on 8 December 2026 in the text in effect through Public Law 119-154; its application to an AI agent is marked as the book's inference). Negligence asks whether people took reasonable care (*The T.J. Hooper*, 60 F.2d 737 (2d Cir. 1932), an admiralty case offered as an analogy; the full opinion read at opencasebook.org on 8 December 2026, the reporter not opened). The Whiteboard Test, from Step 9 of the Slow AI Kitchen, asks the named human to explain the work. Two limits are stated: the record cuts both ways, and Final Liability names who answers inside the organization, not whom a court will hold liable.
 - **Chapter 13, *What This Chapter Has Done*:** one sentence for the new section.
@@ -63,7 +70,7 @@ Patch release, 8 December 2026 (KST): one section added to Chapter 13, *Do Not P
 
 ## v1.12.11 (2026-11-26)
 
-Patch release: the two instruments stated as dated editions. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. Prepared with Claude, approved by Michael Paik.
+Patch release: the two instruments stated as dated editions. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions.
 
 - **`AI_GRC_Master_Reference_v7_16.md` and `AI_Audit_Due_Diligence_Checklist_v5_5.md`:** a note under each title says the file is a dated edition from 26 November 2026, that its version is the last, and that every statement of law is verified against a current primary source before it is relied on. No Part, question, ID, heading or filename changes, and neither version moves. The same note is in the first derived part under `master-reference/`, which `split_markdown.py --verify` confirms rebuilds the Master Reference byte for byte.
 - **The manuscript is unchanged** and remains in development.
@@ -72,21 +79,21 @@ Patch release: the two instruments stated as dated editions. On Michael Paik's r
 
 ## v1.12.10 (2026-11-25)
 
-Patch release, 25 November 2026 (KST): the Korean edition's new title carried in this README. On feedback from a Korean reader, Michael Paik ruled on 25 November 2026 that the Korean title become 최종 책임은 인간이 진다 (previously 최종 책임은 인간에게 있다), released as Korean edition v0.3.0. Prepared with Claude (claude-opus-5-5), approved by Michael Paik.
+Patch release, 25 November 2026 (KST): the Korean edition's new title carried in this README. On feedback from a Korean reader, Michael Paik ruled on 25 November 2026 that the Korean title become 최종 책임은 인간이 진다 (previously 최종 책임은 인간에게 있다), released as Korean edition v0.3.0.
 
 - README: the masthead's 한국어판 link and the Korean edition paragraph carry the new title; the Status line records the change. No manuscript or instrument text changes, so `manuscript/` is not regenerated.
 - README (masthead, Status, How to Cite) and CITATION.cff to 1.12.10, in lockstep.
 
 ## v1.12.9 (2026-11-23)
 
-Patch release, 23 November 2026 (KST): the Preface's note on where this began gains one paragraph naming the predecessor of *Ten Tools for In-House Lawyers*, the author's handbook *Building the Global Legal Function at Korean Conglomerates* (PDF dated November 2008), which he wrote and released for free copying and distribution. A lineage citation only, under Michael Paik's reopening of the no-further-additions rule for this one item on 23 November 2026 (Guild House evaluation, ruling 3; account-maintenance `DECISIONS.md` section A). Written from the handbook's front matter and contents; the manuscript's argument is unchanged. Prepared with Claude, approved by Michael Paik.
+Patch release, 23 November 2026 (KST): the Preface's note on where this began gains one paragraph naming the predecessor of *Ten Tools for In-House Lawyers*, the author's handbook *Building the Global Legal Function at Korean Conglomerates* (PDF dated November 2008), which he wrote and released for free copying and distribution. A lineage citation only, under Michael Paik's reopening of the no-further-additions rule for this one item on 23 November 2026 (Guild House evaluation, ruling 3; account-maintenance `DECISIONS.md` section A). Written from the handbook's front matter and contents; the manuscript's argument is unchanged.
 
 - **Preface, A note on where this began (one paragraph, about 100 words).** The handbook's subject (how Korean multinationals could establish a global legal and compliance function), its free-copying grant, its sequence (identification, diagnosis by interview and document review, mitigation by prevention and triage, management in-house, with human resources and political support) and its opening image of the legal department as the company's goalie; then the distinction drawn: Ten Tools taught the lawyer, the earlier handbook designed the department. The year rests on the PDF's creation date (6 November 2008); the handbook carries no printed date.
 - `manuscript/` regenerated with `split_markdown.py` at the 240,000-byte ceiling, verified to rebuild the manuscript byte for byte. README (masthead, Status, How to Cite) and CITATION.cff to 1.12.9, in lockstep. The Korean edition's mirror lines are reported, not edited.
 
 ## v1.12.8 (2026-11-20)
 
-Patch release, 20 November 2026 (KST): a note on where this began added to the Preface, after the note on AI and this book, tracing the book's lineage to the author's handbook *Ten Tools for In-House Lawyers*, which he wrote and holds the rights to (account-maintenance `DECISIONS.md` section A, 20 November 2026). Written from the handbook only; the manuscript's argument is unchanged. Under Michael Paik's reopening of the no-further-additions rule for exactly two additions, this Preface section and a new method file in `grc`. Prepared with Claude, approved by Michael Paik.
+Patch release, 20 November 2026 (KST): a note on where this began added to the Preface, after the note on AI and this book, tracing the book's lineage to the author's handbook *Ten Tools for In-House Lawyers*, which he wrote and holds the rights to (account-maintenance `DECISIONS.md` section A, 20 November 2026). Written from the handbook only; the manuscript's argument is unchanged. Under Michael Paik's reopening of the no-further-additions rule for exactly two additions, this Preface section and a new method file in `grc`.
 
 - **Preface, A note on where this began (about 690 words).** The handbook's origin, purpose and use in training (Ten Tools, pp. 1 to 3); the three problems (Information, Baggage, Swiss Army Knife); Tool 1's questions with the why tied to the value chain; the known-knowns grid routed to Systems, Communications, Training and Education, with slack capacity and "good enough is good enough" held for the unknown unknowns (Ten Tools, p. 17); and legal work run as Systems in three stages, recorded so improvement is "forced to occur" (Ten Tools, pp. 8 and 27). Two connections are stated as lineage and not as identity: the handbook's sign-here acknowledgment and memo to files (Ten Tools, p. 17) to Final Liability, and its recorded Systems to the audited test of Slow AI. The resemblance between Tool 1's why and the purpose Informed Intent requires, and any link to the GRCnext primitives, are left out and reported for Michael Paik's ruling. At most three short handbook lines are quoted, each with its page.
 - **Table of Contents.** A PREFACE block is added, listing the three Preface notes so the contents match the Preface's structure; the two pre-existing notes were not previously listed, which is reported for Michael Paik's ruling on whether to keep those two lines.
@@ -94,7 +101,7 @@ Patch release, 20 November 2026 (KST): a note on where this began added to the P
 
 ## v1.12.7 (2026-11-18)
 
-Patch release, 18 November 2026 (KST): Appendices I and J completed from the Stanford AI Index Report 2026, Chapter 3 (Responsible AI), read in full with its 92 links checked, under Michael Paik's reopening of the no-further-additions rule for this work behind a Phase 0 gate (plan approved 18 November 2026; account-maintenance `DECISIONS.md` section A). Each completion cites the primary source; the AI Index is cited only for its own analysis. The manuscript is unchanged. Prepared with Claude, approved by Michael Paik.
+Patch release, 18 November 2026 (KST): Appendices I and J completed from the Stanford AI Index Report 2026, Chapter 3 (Responsible AI), read in full with its 92 links checked, under Michael Paik's reopening of the no-further-additions rule for this work behind a Phase 0 gate (plan approved 18 November 2026; account-maintenance `DECISIONS.md` section A). Each completion cites the primary source; the AI Index is cited only for its own analysis. The manuscript is unchanged.
 
 ### Instruments
 - `AI_GRC_Master_Reference_v7_15.md` reissued as `AI_GRC_Master_Reference_v7_16.md`, with a dated amendment note, Version 7.16: Part 1.3 (AI Hazard; the OECD working definitions as the international reference, the EU AI Act's serious incident distinguished), Part 4.4 (human interaction risks), Part 4.6 (cross-dimension effects of a control), Part 5.2 (each language and variety served), Part 5.6 (adversarial and framing divergences: AILuminate Jailbreak v0.5, KaBLE), Part 8.5 (the AI Incident Database and the OECD AI Incidents and Hazards Monitor) and Part 10.1 (vendor responsible AI benchmark results; transparency indices as dated inputs).
@@ -108,7 +115,7 @@ Patch release, 18 November 2026 (KST): Appendices I and J completed from the Sta
 
 ## v1.12.6 (2026-11-16)
 
-Patch release, 16 November 2026 (KST): `PLAN-v1.13.md` items 15 to 17, as the plan proposes, on Michael Paik's ruling of 16 November 2026 (account-maintenance `OPEN-ITEMS.md` item 45(e)); the changes approved at the halt of the remediation session of the same day. Prepared with Claude, approved by Michael Paik.
+Patch release, 16 November 2026 (KST): `PLAN-v1.13.md` items 15 to 17, as the plan proposes, on Michael Paik's ruling of 16 November 2026 (account-maintenance `OPEN-ITEMS.md` item 45(e)); the changes approved at the halt of the remediation session of the same day.
 
 - **Item 15, the pre-deployment specification.** Chapter 9 states that its field list, mapped to the four elements of Informed Intent, is the book's one list. Chapter 5 (which listed what, on what data, for what users, thresholds and response criteria), Chapter 11 (purpose, thresholds, action scope, escalation conditions, exit) and Chapter 21 (performance requirements to oversight mode, with no exit) now point to it; Chapter 21's specification includes the exit, and keeps the performance requirements as what the thresholds test. Appendix E says the Registry records the system against the specification and does not restate it.
 - **Item 16, Punchlist Question 51.** The owner is the Chief Technology Officer, with the accountable executive for the deployment, who alone signs for it, as Chapter 7 allocates; the pairing previously read as two co-owners of the deployment.
@@ -118,7 +125,7 @@ Patch release, 16 November 2026 (KST): `PLAN-v1.13.md` items 15 to 17, as the pl
 
 ## v1.12.5 (2026-11-16)
 
-Patch release, 16 November 2026 (KST): `PLAN-v1.13.md` item 12, the United States federal, Texas and New York City status re-verified at primary sources (account-maintenance `OPEN-ITEMS.md` item 45(c)). Approved for work by Michael Paik on 10 November 2026; the changes approved at the halt of the remediation session of 16 November 2026. Prepared with Claude, approved by Michael Paik.
+Patch release, 16 November 2026 (KST): `PLAN-v1.13.md` item 12, the United States federal, Texas and New York City status re-verified at primary sources (account-maintenance `OPEN-ITEMS.md` item 45(c)). Approved for work by Michael Paik on 10 November 2026; the changes approved at the halt of the remediation session of 16 November 2026.
 
 ### Primary reads, 16 November 2026 (KST)
 Executive Order 14365 (90 Fed. Reg. 58499) and Executive Order 14409 (91 Fed. Reg. 34565), in the Federal Register text on govinfo.gov; Texas H.B. 149 as enrolled, Business and Commerce Code chapter 552 as codified and the bill history, on capitol.texas.gov; the Department of Consumer and Worker Protection's AEDT page on nyc.gov; the State Comptroller's audit 2024-N-6 summary page on osc.ny.gov. Seven reads of the eight allowed; the eighth, the audit report itself (a PDF behind the same site), could not be extracted and is not relied on.
@@ -142,7 +149,7 @@ Executive Order 14365 (90 Fed. Reg. 58499) and Executive Order 14409 (91 Fed. Re
 
 ## v1.12.4 (2026-11-16)
 
-Patch release, 16 November 2026 (KST): `PLAN-v1.13.md` item 14, Chapters 7 and 16 read line by line against the Chapter 7 allocation and the `DOCTRINE.md` section 8 short forms (account-maintenance `OPEN-ITEMS.md` item 45(c)). Approved for work by Michael Paik on 10 November 2026; the changes approved at the halt of the remediation session of 16 November 2026. Prepared with Claude, approved by Michael Paik.
+Patch release, 16 November 2026 (KST): `PLAN-v1.13.md` item 14, Chapters 7 and 16 read line by line against the Chapter 7 allocation and the `DOCTRINE.md` section 8 short forms (account-maintenance `OPEN-ITEMS.md` item 45(c)). Approved for work by Michael Paik on 10 November 2026; the changes approved at the halt of the remediation session of 16 November 2026.
 
 - **Chapter 7, What Final Liability Is Not:** the doctrine "changes who carries the obligation" said no one; it now assigns the obligation to the accountable executive named for each deployment, inside an authority the General Counsel designs.
 - **Chapter 7, The Sign-For Verb:** the elements no single function binds are authority, risk, evidence and consequence, the four Chapter 16 names; the chapter listed three.
@@ -154,7 +161,7 @@ Patch release, 16 November 2026 (KST): `PLAN-v1.13.md` item 14, Chapters 7 and 1
 
 ## v1.12.3 (2026-11-16)
 
-Patch release, 16 November 2026 (KST): Chapter 15 corrected for *In re The Boeing Co. Derivative Litigation*, Consol. C.A. No. 2024-1210-MTZ (Del. Ch. Aug. 13, 2026), read in full in the slip opinion at [courts.delaware.gov](https://courts.delaware.gov/opinions/download.aspx?id=399780) on 16 November 2026 (KST). Approved at the weekly sweep of 16 November 2026 and ruled the same day in its remediation session (`account-maintenance` `DECISIONS.md` section A). Prepared with Claude, approved by Michael Paik.
+Patch release, 16 November 2026 (KST): Chapter 15 corrected for *In re The Boeing Co. Derivative Litigation*, Consol. C.A. No. 2024-1210-MTZ (Del. Ch. Aug. 13, 2026), read in full in the slip opinion at [courts.delaware.gov](https://courts.delaware.gov/opinions/download.aspx?id=399780) on 16 November 2026 (KST). Approved at the weekly sweep of 16 November 2026 and ruled the same day in its remediation session (`account-maintenance` `DECISIONS.md` section A).
 
 - **The 2026 decision added.** Two paragraphs after the *Sanford* commentary: the court granted the motion to dismiss under Rule 23.1 because the plaintiffs had not pleaded that a majority of the board faced a substantial likelihood of liability (slip op. at 21–22, 43–44); the board's reporting after the first settlement (5–6, 29); the red-flag test (30–31, 35–36); production targets as business decisions (36–39); and, labeled as the author's reading, what the distinction between business risk and compliance with positive law (26–27) means for AI. Every statement carries its slip opinion pinpoint.
 - **Statements the decision made untrue, corrected.** The count of decisions in the trajectory; *Sanford* no longer described as the latest development; the trajectory paragraph now says where the duty stops as well as how far it reaches; the three later references to Boeing name the 2021 or the 2026 decision; the chapter summary names both.
@@ -165,9 +172,9 @@ Patch release, 16 November 2026 (KST): Chapter 15 corrected for *In re The Boein
 
 ## v1.12.2 (2026-11-10)
 
-Patch release, 10 November 2026 (KST): the glossary and index added as back matter, the board reading guide linked and the v1.13 plan completed. Decided by Michael Paik on 10 November 2026 (Session 4 of the review of that date); prepared with Claude, approved by Michael Paik.
+Patch release, 10 November 2026 (KST): the glossary and index added as back matter, the board reading guide linked and the v1.13 plan completed. Decided by Michael Paik on 10 November 2026 (Session 4 of the review of that date).
 
-- **Glossary and Index (new back matter, after Appendix N; Table of Contents line added).** 102 terms, each defined in the book's own words with the part where it is first defined, and 157 index entries with 66 sub-entries. Drafted by Message Batch msgbatch_01Uc8JnDXnikaUXcpMHHhk8i (claude-opus-5-5) from the v1.12.1 text; every definition checked by script to occur verbatim in the part named; every index locator computed by script from the text, none entered by hand.
+- **Glossary and Index (new back matter, after Appendix N; Table of Contents line added).** 102 terms, each defined in the book's own words with the part where it is first defined, and 157 index entries with 66 sub-entries. Drafted from the v1.12.1 text; every definition checked by script to occur verbatim in the part named; every index locator computed by script from the text, none entered by hand.
 - **Four term and rule variations corrected,** found by the same build: Chapter 4 defined Services as "the named systems being governed", against Appendix L's "A service is an outcome delivered to customers, staff or partners. It is not a team and not a system."; Chapter 17 said "a named owner" in the Final Liability sentence form, now "a named human owner"; Chapter 7's summary called the name-the-human test "the sign-for test"; Appendix F's HOTL definition gains "and override", as Chapter 14 defines it. Three further gaps that need a ruling are items 15 to 17 of `PLAN-v1.13.md`.
 - **`PLAN-v1.13.md`:** for items 1 to 11, the primary sources to read first and the estimated size; item 9 ruled (the board reading guide is the board edition for now); item 10 narrowed to Appendix M; items 15 to 17 added.
 - **README:** a "Board reading guide" section pointing to *Final Liability Rests with the Human: Board Reading Guide* in AI-Governance-Academy (v1.21.0); the appendix paragraph names the back matter; masthead, Status and How to Cite.
@@ -182,7 +189,7 @@ Patch release, 10 November 2026 (KST): the Korean edition linked. No change to t
 
 ## v1.12.0 (2026-11-10)
 
-Minor release, 10 November 2026 (KST): the book and instruments review of that date. Every change below rests on a ruling in Recommended Rulings v0.2 or on decisions D1 to D7 of Book Findings and Decisions v0.1, all accepted by Michael Paik on 10 November 2026; facts were checked against Verification Register v0.5, with its primary-check rows preferred where they differ from model rows. Prepared with Claude, approved by Michael Paik on 10 November 2026; the three gaps the full read left open are carried in `PLAN-v1.13.md` for the weekly sweeps.
+Minor release, 10 November 2026 (KST): the book and instruments review of that date. Every change below rests on a ruling in Recommended Rulings v0.2 or on decisions D1 to D7 of Book Findings and Decisions v0.1, all accepted by Michael Paik on 10 November 2026; facts were checked against Verification Register v0.5, with its primary-check rows preferred where they differ from model rows. Approved by Michael Paik on 10 November 2026; the three gaps the full read left open are carried in `PLAN-v1.13.md` for the weekly sweeps.
 
 ### Corrections
 - **Colorado (first commit).** The *X.AI LLC v. Weiser* minute order (ECF No. 24) bars enforcement for alleged violations of SB24-205 "(or any legislation replacing or amending SB24-205 enacted during this legislative session)"; SB 26-189, enacted in that session to replace it, is therefore within the stay. Chapter 3 and Appendix J (C6, Part 12, 6-1-1707) say so in the order's words; SB 26-189 "repeals and reenacts" SB 24-205; case number with the -DDD-CYC suffix; the 28-day filing trigger added; docket re-read to 9 November 2026. Register V0020 to V0022, B0018, B0178, B0179.
@@ -220,7 +227,7 @@ A line-by-line read of the whole manuscript after the rulings were applied; abou
 
 ## v1.11.3 (2026-11-09)
 
-Patch release. Train D of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+Patch release. Train D of the improvement rotation (review of 24 October 2026).
 
 - README, License: one line points to `rolldabones/LICENSING.md` (v1.0.0, new), which states once what the account's two licenses permit, that a Client's use in its own operations may fall outside NonCommercial, how to ask and why the two licenses do not mix.
 - README and `CITATION.cff` to v1.11.3; no other file changed.
@@ -228,15 +235,15 @@ Patch release. Train D of the improvement rotation (review of 24 October 2026). 
 ## v1.11.2 (2026-11-03)
 
 - README, A note on accuracy: the reissue history, one 413-word paragraph, becomes a table of dates, changes and issues between an opening paragraph (the EU AI Act status as re-checked on 30 July 2026) and a closing one (amendment notes, Unknown and counsel flags, not legal advice). No claim changed; "an independent review" for 20 October 2026 reads as the change it made. The manuscript and the instruments are unchanged byte for byte.
-- README and `CITATION.cff` to v1.11.2. Train C of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+- README and `CITATION.cff` to v1.11.2. Train C of the improvement rotation (review of 24 October 2026).
 
 ## v1.11.1 (2026-11-02)
 
-Patch release. `AI_Audit_Due_Diligence_Checklist_v5_2.md`, "IDs and Master Reference Parts": the link to the Master Reference still named `AI_GRC_Master_Reference_v7_12.md`, which v1.11.0 removed; it names `AI_GRC_Master_Reference_v7_13.md`, and the v5.2.0 amendment note says so. Found by the account's sweep gate (B2 HIGH) after the v1.11.0 release, where the pre-release check had passed because the old file was still present. README masthead, How to Cite and `CITATION.cff` to v1.11.1. Prepared with Claude, approved by Michael Paik.
+Patch release. `AI_Audit_Due_Diligence_Checklist_v5_2.md`, "IDs and Master Reference Parts": the link to the Master Reference still named `AI_GRC_Master_Reference_v7_12.md`, which v1.11.0 removed; it names `AI_GRC_Master_Reference_v7_13.md`, and the v5.2.0 amendment note says so. Found by the account's sweep gate (B2 HIGH) after the v1.11.0 release, where the pre-release check had passed because the old file was still present. README masthead, How to Cite and `CITATION.cff` to v1.11.1.
 
 ## v1.11.0 (2026-11-02)
 
-Minor release, 2 November 2026 (KST): train B of the improvement rotation (whole-account review of 24 October 2026, reader report 02), on Michael Paik's approval of the drafted text the same day. Prepared with Claude, approved by Michael Paik.
+Minor release, 2 November 2026 (KST): train B of the improvement rotation (whole-account review of 24 October 2026, reader report 02), on Michael Paik's approval of the drafted text the same day.
 
 ### Manuscript
 - **Three doctrines.** Introduction: "It has two anchoring principles" reads "It rests on three doctrines, and two of them anchor it", and the paragraph closes with one sentence naming Informed Intent in the DOCTRINE.md section 8 sentence form and pointing to Chapter 9. Chapter 9: "the two doctrines at the center of this book" reads "the first two of the three doctrines at the center of this book"; the gap argument that follows is unchanged.
@@ -255,7 +262,7 @@ Minor release, 2 November 2026 (KST): train B of the improvement rotation (whole
 
 ## v1.10.0 (2026-10-31)
 
-Manuscript release (minor), 31 October 2026 (KST), on Michael Paik's instruction of the same day to revise the Conclusion to the thinking set out in *The Artificial Familiar* (AI Governance Academy v1.15.0, 30 October 2026). Prepared with Claude, approved by Michael Paik. No appendix instrument changes.
+Manuscript release (minor), 31 October 2026 (KST), on Michael Paik's instruction of the same day to revise the Conclusion to the thinking set out in *The Artificial Familiar* (AI Governance Academy v1.15.0, 30 October 2026). No appendix instrument changes.
 
 ### Changed
 - `Final_Liability_Rests_with_the_Human.md`, Conclusion, "The Workshop" and "Lamp, Bench, Seal". **Change of view, recorded in the text.** The Conclusion called the homunculus "the right figure for the agent"; it now says that the author first took it so, that his thinking on agentic AI has moved and why (the homunculus invites the question of resemblance, and agents that plan and call tools make that mistake easier and more expensive), and it makes the familiar the figure for the agent: commissioned for a purpose on stated terms, kept small enough to be owned and sent away when the work is done. *The Artificial Familiar* is cited, with its link, as where that thinking now lives. The three stations, the lamp and the first seal now name the familiar; the second seal reads "A familiar answers to the name its keeper gave it; the seal carries the keeper’s own." **Correction:** "The oldest dream of making a mind is the homunculus" is replaced, because older made beings exist (the bronze guardian of Crete, the clay man of the Talmud); the passage now places the alchemist's homunculus among them. The workshop image keeps the clerk-engine and its key and drops the "soot-smudged fingers" and "labors" language, in line with the piece's premise that AI is not anthropomorphized. Doctrine unchanged; the lamp, bench and seal and every other passage of the Conclusion unchanged.
@@ -264,7 +271,7 @@ Manuscript release (minor), 31 October 2026 (KST), on Michael Paik's instruction
 
 ## v1.9.2 (2026-10-20)
 
-Corrections release (patch), 20 October 2026 (KST). Independent review of 20 October 2026; changes made with Claude, approved by Michael Paik. Both appendix instruments are reissued under new version numbers rather than edited in place; the manuscript is corrected in place, as the file of record.
+Corrections release (patch), 20 October 2026 (KST). Independent review of 20 October 2026. Both appendix instruments are reissued under new version numbers rather than edited in place; the manuscript is corrected in place, as the file of record.
 
 ### Changed
 - `AI_GRC_Master_Reference_v7_11.md` reissued as `AI_GRC_Master_Reference_v7_12.md` (262,037 bytes) with a dated amendment note of 20 October 2026 (KST). Law and citation: EU AI Act application dates pinned to Art. 113, third paragraph, points (a) and (c), as replaced by Regulation (EU) 2026/1744, Art. 1, point (40), and Art. 111(4) (Art. 1, point (39)(b)); the Article 5(1)(ba) and (bb) date confirmed at 2 December 2026 and the Unknown at C3 and C4(d) closed; Art. 43 conformity assessment restated (Annex VI, Annex VII as a procedure, Art. 43(3) as replaced); sandboxes are Arts 57 to 59; Art. 53(1)(c) and (d) separated. Korea: Act No. 21311 in force 22 January 2026 except its 21 July 2026 provisions; Decree No. 36580 described; Art. 32 rests on the three conjunctive criteria of Decree Art. 24(1); Art. 36(3) deems the appointing operator, not the representative, to have committed a violation; the grace period is MSIT administrative policy. Colorado: SB 26-189 enacted 14 May 2026, repeal effective 1 January 2027; HB 26-1263 took effect 12 August 2026, operator duties from 1 January 2027; the *xAI v. Weiser* stay cited as *X.AI LLC v. Weiser*, No. 1:26-cv-01515 (D. Colo. Apr. 27, 2026) (minute order, ECF No. 24), its date and scope verified from the docket text as published by PacerMonitor, read 20 October 2026 (the signed order was not read), with the scope stated and the absence of a preliminary-injunction motion as of 6 October 2026 recorded. Facts: UC Berkeley CLTC Profile Version 1.2 is April 2026; CSET Operationalizing AI Guidance has 18 steps under top-level stages, licensed CC BY-NC 4.0; Kleinberg, Mullainathan and Raghavan dated 2017. Doctrine: the Doctrinal Frame opens each doctrine with its DOCTRINE.md section 8 sentence form, verbatim. (BOOK-03, -04, -07, -08, -09, -15, -16, -17, -20, -25, -29, -38, -45, -46, -48, X-01.)
