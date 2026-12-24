@@ -2,6 +2,18 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v1.14.0 (2026-12-24)
+
+Minor release: Chapters 12, 13 and 18, on Michael Paik's rulings of 6, 8 and 15 December 2026 (KST). No chapter title changes. A further December release, as an exception to one release per repository per month, on his instruction of 24 December 2026 to run the January sweep early. The Korean edition does not carry these changes; two of them wait for its reviewer.
+
+- **Chapter 13, corrected:** the chapter no longer says that the legal literature has reached Final Liability. It says what the scholarship supports, that the system should not be the one that answers, and names the gap Diamantis finds in United States corporate liability law, which the doctrine answers as governance and not as law. The opening says that agency law has usually handled technological substitution. The airline answered in *Moffatt* because it was the party the traveler had dealt with and sued.
+- **Chapter 13, added:** four paragraphs on *Mobley v. Workday* and *Garcia v. Character Technologies*, two orders on the pleadings that show how a party further up the chain can be brought in.
+- **Chapter 12, added:** one paragraph on an article that shares responsibility for a bug and what that leaves out (Ezekiel and Tonelli, Anthropic, 23 September 2026), and one sentence that points to the Slow AI Kitchen's five practice rules.
+- **Chapter 18, added:** three passages that read the chapter's clocks against published clause sets, the European Commission community of practice's model clauses for AI procurement (February 2025) and the Australian Digital Transformation Agency's AI Model Clauses (version 2.0, 17 March 2025). The Australian site was offline on 24 December 2026, so the text states the version it relies on.
+- **Index:** seven new entries, and Anthropic gains Chapter 12.
+- **`manuscript/`:** regenerated with `split_markdown.py` and verified to rebuild the source byte for byte (907,635 bytes).
+- README masthead, the edition history line and How to Cite, and `CITATION.cff`, to 1.14.0, in lockstep.
+
 ## v1.13.1 (2026-12-19)
 
 Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. The manuscript and both instruments are unchanged. A further December release, as an exception to one release per repository per month.

@@ -15,7 +15,7 @@
 
 **That absence changes who must bear the consequence.**
 
-Agency law has spent centuries working out who answers when an agent acts. Someone authorizes. Someone acts. Scope matters. Records matter. Accountability is not a mood. The doctrine is older than the modern corporation and has handled every prior technological substitution of human labor by treating the substituting tool as an extension of the principal who chose to deploy it. That settles part of the question.
+Agency law has spent centuries working out who answers when an agent acts. Someone authorizes. Someone acts. Scope matters. Records matter. Accountability is not a mood. The doctrine is older than the modern corporation and has usually handled the technological substitution of human labor by treating the substituting tool as an extension of the principal who chose to deploy it. That settles part of the question.
 
 It does not settle the part that matters most for governance design. The discipline that reputation produced in human agency was not only legal. It was social. Agents who lied lost Clients. Agents who cut corners lost partners. Agents who exposed the principal to harm were not retained for the next engagement. The cost of misconduct was paid by the agent, not only by the principal, and that distribution of cost was the engine that made the agency relationship work most of the time without requiring the principal to inspect every act.
 
@@ -57,15 +57,17 @@ That other form is governance.
 
 ## Algorithms Are Not Moral or Legal Agents
 
-The legal literature has converged on the same conclusion the agency analysis reaches.
+On one point, legal personhood, the scholarship supports the agency analysis: the system should not be the one that answers.
 
 Bryson, Diamantis and Grant (2017) argued in Artificial Intelligence and Law that conferring legal personhood on purely synthetic entities, then the subject of a European Parliament resolution (16 February 2017, paragraph 59(f)) inviting the Commission to consider, in the long run, a specific legal status of “electronic persons”, on which no legislative proposal followed, would be morally unnecessary and legally troublesome. The reasons matter for governance design. Legal personhood is a fiction the law assigns to entities that can be held accountable. The accountability mechanisms that personhood enables, sanction, exclusion, the ability to be sued and to satisfy a judgment, depend on the entity having interests of its own that the sanction can reach. Synthetic entities have no such interests. Conferring personhood on them therefore creates a vehicle that absorbs liability without bearing it.
 
 That is the textbook failure mode of any liability shield: someone who took the benefit of the relationship is no longer in the room when the cost arrives.
 
-The Bryson, Diamantis and Grant analysis concludes that “difficulties in holding ‘electronic persons’ accountable when they violate the rights of others outweigh the highly precarious moral interests that AI legal personhood might protect” (Bryson, Diamantis and Grant 2017, 273). Translated for governance work, the principle is simpler. The law will not create a legal mechanism that lets the principal walk away from the consequence of an agent the principal deployed. Even where regulators flirt with that mechanism, careful courts will look past it to the human who authorized the deployment.
+The Bryson, Diamantis and Grant analysis concludes that “difficulties in holding ‘electronic persons’ accountable when they violate the rights of others outweigh the highly precarious moral interests that AI legal personhood might protect” (Bryson, Diamantis and Grant 2017, 273). Translated for governance work, the principle is simpler. The law should not create a mechanism that lets the principal walk away from the consequence of an agent the principal deployed. The authors do not say that it cannot. They say that a machine could be declared a legal person, that people would use it to shed their own liability and that a court will not always be able to look behind it to the humans (sections 4.2 and 5).
 
-Final Liability is not a doctrine this book invented. It is the conclusion the legal literature has already reached.
+That settles who should not answer. It does not settle who does. One of the three authors has since argued that United States corporate liability law has a gap at this point. The general rule makes a corporation liable for harm an employee causes within the scope of employment, and an algorithm is not an employee (Diamantis, “Employed Algorithms,” 72 Duke L.J. 797, 801, 847 (2023)). A system can do harm although everyone who programmed and operated it was faultless, and then there is no culpable employee to find (808). His remedy is to treat an algorithm as employed by any corporation that takes substantial benefit from it and has substantial control over it (848–49). That is a proposal and not the law. He adds that the argument is less urgent where negligence is enough and weakest where liability is strict (813). Moffatt, discussed next, was decided in negligent misrepresentation, and the airline answered.
+
+Final Liability is this book’s governance answer to that gap. It does not change what a court may hold. It ensures that before the system runs there is a named human with the duty to understand it and the power to stop it.
 
 The chapter title’s claim takes that one step further. The agent has no reputational skin in the game because it has no skin at all. The interests required to give the sanction purchase do not exist. The principal who deploys the agent has skin, name, capital, license and reputation. The accountability that the agent cannot bear has to land somewhere, and that is the only somewhere available.
 
@@ -79,9 +81,17 @@ Air Canada’s defense was instructive. It argued that it could not be held liab
 
 Negligent misrepresentation requires a duty of care, an inaccurate representation, negligence in making it, reasonable reliance and resulting damage. All five elements were available against Air Canada because the chatbot was Air Canada speaking, in the same way the static webpage was Air Canada speaking. The airline did not get to choose which channel of its own communication carried liability and which did not. The user did not bear the burden of cross-checking one part of the airline’s website against another.
 
-The case is small. The principle is not. The agent has no reputational skin in the game. The chatbot did not lose anything when its statement turned out to be wrong. The airline did. The cost flowed to the entity with skin, because that is the only entity from which cost can be recovered.
+The case is small. The principle is not. The agent has no reputational skin in the game. The chatbot did not lose anything when its statement turned out to be wrong. The airline did. The cost flowed to the entity with skin, because the airline was the party the traveler had dealt with and the party the traveler sued.
 
 Every organization deploying a customer-facing agent is in the same posture. The agent makes representations. The representations bind the principal. The agent does not bear the cost when the representation is wrong. The principal does. The governance work consists of recognizing that distribution before the regulator or the tribunal does.
+
+Moffatt answers for the deployer. It does not address whoever built the chatbot: Air Canada gave the tribunal no information about the nature of the tool (para 14). Two United States orders show how a party further up the chain can be brought in.
+
+In *Mobley v. Workday, Inc.*, No. 3:23-cv-00770 (N.D. Cal. July 12, 2024), a job applicant sued the maker of the screening software, not the employers that used it. The court let his federal disparate impact claims proceed on the theory that Workday was the employers’ agent, because he had plausibly alleged that they delegated to its tools their traditional function of rejecting candidates (slip op. at 7, 9, 11, 15). The vendor of a spreadsheet or an email program would not be an agent, because its product takes no part in the decision (slip op. at 11).
+
+In *Garcia v. Character Technologies, Inc.*, No. 6:24-cv-01903 (M.D. Fla. May 21, 2025), the company that built the companion chatbot also ran it, and the party further up the chain was Google. The court treated the app as a product to the extent that the claims concerned defects in the app and not the ideas or expression in it (slip op. at 36). It also held that the complaint sufficiently alleged Google’s liability as the manufacturer of a component part, on allegations that Google took a substantial part in integrating its models into the app (slip op. at 18–20). The case settled and was dismissed with prejudice on 19 October 2026.
+
+Both orders were made on the pleadings, and neither finds anyone liable. They add a possible defendant. They do not remove the deployer.
 
 ## The Indemnity That Does Not Catch the Fall
 

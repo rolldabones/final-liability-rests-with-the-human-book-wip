@@ -129,7 +129,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - AI GRC Master Reference (Appendix J), 1, 3, 5, 17, 18, 19, 21, App D, App E, App F
 - AI Incident Database, 11
 - AI Liability Directive, 3
-- Anthropic, P, 15, 21
+- Anthropic, P, 12, 15, 21
 - Apollo Research, App H
 - Apparent authority, 11
 - Approve, Communicate and Deploy, 8
@@ -172,7 +172,9 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - Deloitte, 15
 - Deployment record, 5, 6, 8, 9, 22, App N
 - Design History File, 20
+- Diamantis, Mihailis E., 13
 - Digital Omnibus on AI, 3, 19, App F
+- Digital Transformation Agency (Australia), AI model clauses, 18
 - DILEMA project, 12
 - Double governance problem, 10
 - Due diligence and due care, P, 1, 2, 5, 10, 14, 17, 18, 19, 21, 22, App D, App F, App N
@@ -189,11 +191,13 @@ The glossary gives each defined or load-bearing term as the book states it, in t
   - Article 50, 3, App E
   - Article 73, 20, App D, App F
   - Article 85, 13, 17, 18
+- EU model contractual clauses for AI procurement, 18
 - Evidence hierarchy, 21
 - Evidence pipeline, 3, 4, 5, 6, 7, 8, 12, 14, 16, 20, 21, C, App E
 - Exception reports, 1, 3, 21, 22
 - Executive Order of 11 December 2025, 3
 - EY, 15
+- Ezekiel, Jonah, 12
 - Fairness impossibility results, 20
 - Familiar, C
 - Federal Trade Commission Act, 17
@@ -209,6 +213,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - Fruit of the poisonous tree, 21
 - Fundamental Rights Impact Assessment (FRIA), 1, 5, 19, 20, App D, App E, App F
 - Galbraith, John Kenneth, 14, E, App H
+- *Garcia v. Character Technologies*, 13
 - GDPR, 17, 18, 20, App F
   - Article 5(2) accountability principle, 20
   - Article 33, 20
@@ -288,6 +293,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - Medical materialism, 21
 - Mens rea, 13
 - MITRE ATLAS, 21, 22
+- *Mobley v. Workday*, 13
 - *Moffatt v. Air Canada*, 13, 15
 - Moskowitz, Howard, E
 - Naur, Peter, 17
@@ -342,6 +348,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - TEVV, 9, 19, 21, 22, App D, App E
 - Texas Responsible Artificial Intelligence Governance Act, 3
 - Three Lines Model, 6, 8, 14, 16, C, App D, App E
+- Tonelli, Lexie, 12
 - Trompenaars, Fons, 10
   - corporate culture typology, 10
   - universalism and particularism, 10

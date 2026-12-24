@@ -17,13 +17,13 @@ Derived from [Final_Liability_Rests_with_the_Human.md](../Final_Liability_Rests_
 | 11 | [CHAPTER 9: Informed Intent](10-chapter-9-informed-intent.md) | 22 |
 | 12 | [PART III: THE PRINCIPAL WAS ALWAYS HUMAN · CHAPTER 10: Culture as Code: How Agentic AI Reshapes the Organizational Operating System](11-chapter-10-culture-as-code-how-agentic-ai-reshapes-the.md) | 44 |
 | 13 | [CHAPTER 11: The Agent in the Room](12-chapter-11-the-agent-in-the-room.md) | 19 |
-| 14 | [CHAPTER 12: The Human in the Loop Is Not a Shaman](13-chapter-12-the-human-in-the-loop-is-not-a-shaman.md) | 43 |
-| 15 | [CHAPTER 13: Agents Have No Reputational Skin in the Game](14-chapter-13-agents-have-no-reputational-skin-in-the-game.md) | 29 |
+| 14 | [CHAPTER 12: The Human in the Loop Is Not a Shaman](13-chapter-12-the-human-in-the-loop-is-not-a-shaman.md) | 44 |
+| 15 | [CHAPTER 13: Agents Have No Reputational Skin in the Game](14-chapter-13-agents-have-no-reputational-skin-in-the-game.md) | 32 |
 | 16 | [CHAPTER 14: The Three Lines and the Trust Boundary](15-chapter-14-the-three-lines-and-the-trust-boundary.md) | 28 |
 | 17 | [CHAPTER 15: Principal-Agent Risk at Machine Speed](16-chapter-15-principal-agent-risk-at-machine-speed.md) | 44 |
 | 18 | [CHAPTER 16: Running the Governance](17-chapter-16-running-the-governance.md) | 13 |
 | 19 | [PART IV: THE CONTRACT WAS ALWAYS THE WORKFLOW · CHAPTER 17: A Contract Is Not Paper. It Is a Mechanism for Future Performance.](18-chapter-17-a-contract-is-not-paper-it-is-a-mechanism-for.md) | 20 |
-| 20 | [CHAPTER 18: A Contract Is a Set of Clocks](19-chapter-18-a-contract-is-a-set-of-clocks.md) | 17 |
+| 20 | [CHAPTER 18: A Contract Is a Set of Clocks](19-chapter-18-a-contract-is-a-set-of-clocks.md) | 20 |
 | 21 | [PART V: THE EVIDENCE PROBLEM · CHAPTER 19: Enterprise AI Is Purchased, Insured and Defended on Proof](20-chapter-19-enterprise-ai-is-purchased-insured-and-defended.md) | 29 |
 | 22 | [CHAPTER 20: You Cannot Prove That Nothing Happened](21-chapter-20-you-cannot-prove-that-nothing-happened.md) | 28 |
 | 23 | [CHAPTER 21: Audit-Grade Evidence in the Agentic Environment](22-chapter-21-audit-grade-evidence-in-the-agentic-environment.md) | 77 |

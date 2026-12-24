@@ -505,7 +505,9 @@ If the answer is everyone, the answer is no one.
 
 Final Liability does not deny that responsibility is distributed. It rejects the conclusion that distribution makes responsibility disappear. The task of governance is to convert distributed contribution into named accountability.
 
-That means system ownership must be explicit. Use-case ownership must be explicit. Data ownership must be explicit. Model-change ownership must be explicit. Monitoring ownership must be explicit. Incident ownership must be explicit. Escalation ownership must be explicit. Authority to stop must be explicit.
+Sound advice can still lose the owner. In September 2026 an article in Anthropic’s Notes from the Field series advised enterprises modernizing critical systems with AI agents to agree in advance how deeply humans will review each class of change, on a directive from the top. One reason it gave was that responsibility for a bug that reaches production is then “shared, not pinned on whoever approved the change” (Ezekiel and Tonelli, “How to Prepare for AI-Driven Code Modernization Projects,” 23 September 2026). The worry is fair. A reviewer who did the review the policy assigned should not become its scapegoat. But sharing is not allocation. The executive named for the deployment adopts the policy and answers for what it lets through. The reviewer answers for the review assigned. Both names are on the record before the first change ships.
+
+That means system ownership must be explicit. Use-case ownership must be explicit. Data ownership must be explicit. Model-change ownership must be explicit. Monitoring ownership must be explicit. Incident ownership must be explicit. Escalation ownership must be explicit. Authority to stop must be explicit. Which actions wait for a named person at an approval point is a working question, and the fourth of the five practice rules in the Slow AI Kitchen’s Lean AI module answers it: an action with no way back does.
 
 Not in a decorative Responsible, Accountable, Consulted, Informed matrix that nobody reads after launch.
 

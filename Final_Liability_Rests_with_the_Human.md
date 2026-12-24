@@ -1967,7 +1967,9 @@ If the answer is everyone, the answer is no one.
 
 Final Liability does not deny that responsibility is distributed. It rejects the conclusion that distribution makes responsibility disappear. The task of governance is to convert distributed contribution into named accountability.
 
-That means system ownership must be explicit. Use-case ownership must be explicit. Data ownership must be explicit. Model-change ownership must be explicit. Monitoring ownership must be explicit. Incident ownership must be explicit. Escalation ownership must be explicit. Authority to stop must be explicit.
+Sound advice can still lose the owner. In September 2026 an article in Anthropic’s Notes from the Field series advised enterprises modernizing critical systems with AI agents to agree in advance how deeply humans will review each class of change, on a directive from the top. One reason it gave was that responsibility for a bug that reaches production is then “shared, not pinned on whoever approved the change” (Ezekiel and Tonelli, “How to Prepare for AI-Driven Code Modernization Projects,” 23 September 2026). The worry is fair. A reviewer who did the review the policy assigned should not become its scapegoat. But sharing is not allocation. The executive named for the deployment adopts the policy and answers for what it lets through. The reviewer answers for the review assigned. Both names are on the record before the first change ships.
+
+That means system ownership must be explicit. Use-case ownership must be explicit. Data ownership must be explicit. Model-change ownership must be explicit. Monitoring ownership must be explicit. Incident ownership must be explicit. Escalation ownership must be explicit. Authority to stop must be explicit. Which actions wait for a named person at an approval point is a working question, and the fourth of the five practice rules in the Slow AI Kitchen’s Lean AI module answers it: an action with no way back does.
 
 Not in a decorative Responsible, Accountable, Consulted, Informed matrix that nobody reads after launch.
 
@@ -2105,7 +2107,7 @@ The chapter has set the condition for real oversight. A named human, with author
 
 **That absence changes who must bear the consequence.**
 
-Agency law has spent centuries working out who answers when an agent acts. Someone authorizes. Someone acts. Scope matters. Records matter. Accountability is not a mood. The doctrine is older than the modern corporation and has handled every prior technological substitution of human labor by treating the substituting tool as an extension of the principal who chose to deploy it. That settles part of the question.
+Agency law has spent centuries working out who answers when an agent acts. Someone authorizes. Someone acts. Scope matters. Records matter. Accountability is not a mood. The doctrine is older than the modern corporation and has usually handled the technological substitution of human labor by treating the substituting tool as an extension of the principal who chose to deploy it. That settles part of the question.
 
 It does not settle the part that matters most for governance design. The discipline that reputation produced in human agency was not only legal. It was social. Agents who lied lost Clients. Agents who cut corners lost partners. Agents who exposed the principal to harm were not retained for the next engagement. The cost of misconduct was paid by the agent, not only by the principal, and that distribution of cost was the engine that made the agency relationship work most of the time without requiring the principal to inspect every act.
 
@@ -2147,15 +2149,17 @@ That other form is governance.
 
 ## Algorithms Are Not Moral or Legal Agents
 
-The legal literature has converged on the same conclusion the agency analysis reaches.
+On one point, legal personhood, the scholarship supports the agency analysis: the system should not be the one that answers.
 
 Bryson, Diamantis and Grant (2017) argued in Artificial Intelligence and Law that conferring legal personhood on purely synthetic entities, then the subject of a European Parliament resolution (16 February 2017, paragraph 59(f)) inviting the Commission to consider, in the long run, a specific legal status of “electronic persons”, on which no legislative proposal followed, would be morally unnecessary and legally troublesome. The reasons matter for governance design. Legal personhood is a fiction the law assigns to entities that can be held accountable. The accountability mechanisms that personhood enables, sanction, exclusion, the ability to be sued and to satisfy a judgment, depend on the entity having interests of its own that the sanction can reach. Synthetic entities have no such interests. Conferring personhood on them therefore creates a vehicle that absorbs liability without bearing it.
 
 That is the textbook failure mode of any liability shield: someone who took the benefit of the relationship is no longer in the room when the cost arrives.
 
-The Bryson, Diamantis and Grant analysis concludes that “difficulties in holding ‘electronic persons’ accountable when they violate the rights of others outweigh the highly precarious moral interests that AI legal personhood might protect” (Bryson, Diamantis and Grant 2017, 273). Translated for governance work, the principle is simpler. The law will not create a legal mechanism that lets the principal walk away from the consequence of an agent the principal deployed. Even where regulators flirt with that mechanism, careful courts will look past it to the human who authorized the deployment.
+The Bryson, Diamantis and Grant analysis concludes that “difficulties in holding ‘electronic persons’ accountable when they violate the rights of others outweigh the highly precarious moral interests that AI legal personhood might protect” (Bryson, Diamantis and Grant 2017, 273). Translated for governance work, the principle is simpler. The law should not create a mechanism that lets the principal walk away from the consequence of an agent the principal deployed. The authors do not say that it cannot. They say that a machine could be declared a legal person, that people would use it to shed their own liability and that a court will not always be able to look behind it to the humans (sections 4.2 and 5).
 
-Final Liability is not a doctrine this book invented. It is the conclusion the legal literature has already reached.
+That settles who should not answer. It does not settle who does. One of the three authors has since argued that United States corporate liability law has a gap at this point. The general rule makes a corporation liable for harm an employee causes within the scope of employment, and an algorithm is not an employee (Diamantis, “Employed Algorithms,” 72 Duke L.J. 797, 801, 847 (2023)). A system can do harm although everyone who programmed and operated it was faultless, and then there is no culpable employee to find (808). His remedy is to treat an algorithm as employed by any corporation that takes substantial benefit from it and has substantial control over it (848–49). That is a proposal and not the law. He adds that the argument is less urgent where negligence is enough and weakest where liability is strict (813). Moffatt, discussed next, was decided in negligent misrepresentation, and the airline answered.
+
+Final Liability is this book’s governance answer to that gap. It does not change what a court may hold. It ensures that before the system runs there is a named human with the duty to understand it and the power to stop it.
 
 The chapter title’s claim takes that one step further. The agent has no reputational skin in the game because it has no skin at all. The interests required to give the sanction purchase do not exist. The principal who deploys the agent has skin, name, capital, license and reputation. The accountability that the agent cannot bear has to land somewhere, and that is the only somewhere available.
 
@@ -2169,9 +2173,17 @@ Air Canada’s defense was instructive. It argued that it could not be held liab
 
 Negligent misrepresentation requires a duty of care, an inaccurate representation, negligence in making it, reasonable reliance and resulting damage. All five elements were available against Air Canada because the chatbot was Air Canada speaking, in the same way the static webpage was Air Canada speaking. The airline did not get to choose which channel of its own communication carried liability and which did not. The user did not bear the burden of cross-checking one part of the airline’s website against another.
 
-The case is small. The principle is not. The agent has no reputational skin in the game. The chatbot did not lose anything when its statement turned out to be wrong. The airline did. The cost flowed to the entity with skin, because that is the only entity from which cost can be recovered.
+The case is small. The principle is not. The agent has no reputational skin in the game. The chatbot did not lose anything when its statement turned out to be wrong. The airline did. The cost flowed to the entity with skin, because the airline was the party the traveler had dealt with and the party the traveler sued.
 
 Every organization deploying a customer-facing agent is in the same posture. The agent makes representations. The representations bind the principal. The agent does not bear the cost when the representation is wrong. The principal does. The governance work consists of recognizing that distribution before the regulator or the tribunal does.
+
+Moffatt answers for the deployer. It does not address whoever built the chatbot: Air Canada gave the tribunal no information about the nature of the tool (para 14). Two United States orders show how a party further up the chain can be brought in.
+
+In *Mobley v. Workday, Inc.*, No. 3:23-cv-00770 (N.D. Cal. July 12, 2024), a job applicant sued the maker of the screening software, not the employers that used it. The court let his federal disparate impact claims proceed on the theory that Workday was the employers’ agent, because he had plausibly alleged that they delegated to its tools their traditional function of rejecting candidates (slip op. at 7, 9, 11, 15). The vendor of a spreadsheet or an email program would not be an agent, because its product takes no part in the decision (slip op. at 11).
+
+In *Garcia v. Character Technologies, Inc.*, No. 6:24-cv-01903 (M.D. Fla. May 21, 2025), the company that built the companion chatbot also ran it, and the party further up the chain was Google. The court treated the app as a product to the extent that the claims concerned defects in the app and not the ideas or expression in it (slip op. at 36). It also held that the complaint sufficiently alleged Google’s liability as the manufacturer of a component part, on allegations that Google took a substantial part in integrating its models into the app (slip op. at 18–20). The case settled and was dismissed with prejudice on 19 October 2026.
+
+Both orders were made on the pleadings, and neither finds anyone liable. They add a possible defendant. They do not remove the deployer.
 
 ## The Indemnity That Does Not Catch the Fall
 
@@ -2749,17 +2761,21 @@ The audit clock and the system change clock are running at different speeds, and
 
 The repair is to set the clock to the speed of the thing being governed and to scope it to the evidence that answers the question. The clause should grant the right to review the AI-specific testing, bias-evaluation and model-validation records for the version actually in use, rather than a general right to inspect the premises once a year. It should provide for an independent audit against a recognized control framework, a SOC 2 examination or an ISO/IEC 42001 management-system audit, conducted at the vendor’s expense on a defined cadence, which shifts the cost to the party that holds the information and ties the evidence to a standard that exists independently of the parties. And it should include a cooperation obligation that activates not on the annual calendar but on a triggering event: when the customer is responding to a regulator, to a data subject exercising a right of access or to an affected-person complaint.
 
+Published model terms already go part of the way. The model clauses that the European Commission’s Community of Practice on the Procurement of AI issued for public buyers of high-risk AI let the buyer audit “once per calendar year or in relation to any Substantial Modification” (MCC-AI-High-Risk, version February 2025, Article 20.5). That ties the audit clock to the change clock, which is the repair this section calls for. Two features stop short of the rest of it. The buyer pays its own auditor and a reasonable fee for the supplier’s costs, and the fee falls away only if the audit finds that the supplier has failed to perform (Article 20.7), so the cost stays with the party that holds the least information. A private buyer should negotiate that point rather than cite the clause for it. And a change counts as a Substantial Modification only if it was not foreseen or planned in the supplier’s initial conformity assessment (Section A), so a predetermined update does not trigger the audit, and the version problem survives the clause. The light version, written for AI that is not high-risk, has no audit article at all: the buyer may ask, on first request, for all information necessary to demonstrate compliance, and no deadline is set for the answer (MCC-AI-Light, version February 2025, Article 9.2). That is the slow clock in current dress. Both sets are working documents and state no official position of the Commission.
+
 The difference between the standard clause and the repaired one is the difference between a clock set to the vendor’s convenience and a clock set to the schedule the loss runs on. The repaired clause produces evidence about the version that actually did the work, at the vendor’s expense, against a framework the customer did not have to invent, on the schedule the customer is actually asked to answer. It is more expensive for the vendor to grant and harder to negotiate, which is exactly why it has to be negotiated at the drafting table, where the cadence is still movable, rather than discovered after the inquiry has begun and the clock has already failed to strike.
 
 ## The Cooperation Clock
 
-The cooperation clock is the one most often missing and most often decisive. When a regulator opens an inquiry, a data subject exercises a right of access under Article 15 of the General Data Protection Regulation or an affected person lodges a complaint with a market surveillance authority under the Article 85 administrative route, the customer needs information from the vendor on the schedule the inquiry sets, not on the schedule the contract finds convenient. A regulator does not wait for the customer’s annual audit window. A statutory access request runs on a statutory deadline. The complaint runs on the schedule of the harm. A cooperation obligation that activates on those events, with a defined response window written into the clause, is the clock that lets the customer answer the question it is being asked in time to answer it.
+The cooperation clock is the one most often missing and most often decisive. When a regulator opens an inquiry, a data subject exercises a right of access under Article 15 of the General Data Protection Regulation or an affected person lodges a complaint with a market surveillance authority under the Article 85 administrative route, the customer needs information from the vendor on the schedule the inquiry sets, not on the schedule the contract finds convenient. A regulator does not wait for the customer’s annual audit window. A statutory access request runs on a statutory deadline. The complaint runs on the schedule of the harm. A cooperation obligation that activates on those events, with a defined response window written into the clause, is the clock that lets the customer answer the question it is being asked in time to answer it. The Commission’s model clauses oblige the supplier to provide information on first request, and to help explain an individual decision when the buyer asks (MCC-AI-High-Risk, Articles 14.1, optional there, and 20.1; MCC-AI-Light, Article 11.1), but they set no response window. The window has to be written in.
 
 Without that clock, the customer holds an annual audit right and a one-month statutory deadline, and the two do not meet. The customer is the party the regulator addresses, the data subject names and the complaint identifies, and the customer is the party that has to produce, from the vendor, the records that explain what the system did. If the only mechanism for extracting those records runs once a year by appointment, the customer will be standing in front of a deadline holding a right it cannot exercise in time. The cooperation clock is the contractual instrument that makes the vendor part of the answer rather than an obstacle to it.
 
 ## The Set of Clocks
 
 The audit clock is one of several, and the discipline is to read the whole set together rather than clause by clause. The notification clock governs when the vendor has to tell the customer that something material has happened. The incident clock governs the window inside which a failure has to be disclosed once it is known. The change clock governs the notice the vendor owes before a model update, a data-sourcing change or a change to the service terms. The termination clock governs how fast the customer can exit when the vendor fails to meet its obligations. Each clock has a cadence. Each cadence was either set deliberately, on a theory of when the customer would need the thing the clock delivers, or inherited from the library without a theory at all. The contract works as a temporal machine only when the clocks are synchronized to one another and to the speed of the system they govern. A notification clock that strikes after the incident clock has already expired is a clock that tells the customer the bad news too late to act on it.
+
+A published government clause set shows that these clocks can be written into the contract. In the clauses the Australian Digital Transformation Agency offers to a buyer commissioning a bespoke AI system (AI Model Clauses, version 2.0, published 17 March 2025), the seller must have the buyer’s written approval before changing the underlying model in a way that takes it outside what the buyer approved, including the model’s country of origin, its ownership and where its data sits, and the buyer may terminate if it refuses (clauses 2.3.3 and 2.3.5). An optional clause keeps a set number of earlier iterations with a log of the differences between them and requires the seller to roll the system back to one on the buyer’s request (clause 7.1). Another gives the cooperation clock a deadline: reports or information on request within ten business days, unless the buyer sets another time (clause 9.1.1). The change clock strikes before the change, the prior version stays available and the response window is written into the clause. Every clause in the set is optional. The buyer has to choose them, and that choice is made at the drafting table.
 
 This set of clocks is distinct from the clock in Chapter 8, and the distinction is worth drawing so the two do not blur. That chapter described the organization’s own operating clock, the single sustained cadence that Slow AI runs internally from deployment until the system is retired. The clocks here are contractual. They run between the parties and govern when obligation and evidence cross the boundary. The internal clock and the contractual clocks have to keep the same time. An organization running a disciplined internal cadence against a vendor whose contractual clocks are set to annual, business hours and vendor veto will find that its own clock cannot get the evidence it needs when its own cadence calls for it. The internal clock strikes and reaches for the record, and the contractual clock that was supposed to deliver the record does not strike for another eleven months. Discipline on one side of the boundary cannot compensate for a clock set wrong on the other.
 
@@ -4659,7 +4675,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - AI GRC Master Reference (Appendix J), 1, 3, 5, 17, 18, 19, 21, App D, App E, App F
 - AI Incident Database, 11
 - AI Liability Directive, 3
-- Anthropic, P, 15, 21
+- Anthropic, P, 12, 15, 21
 - Apollo Research, App H
 - Apparent authority, 11
 - Approve, Communicate and Deploy, 8
@@ -4702,7 +4718,9 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - Deloitte, 15
 - Deployment record, 5, 6, 8, 9, 22, App N
 - Design History File, 20
+- Diamantis, Mihailis E., 13
 - Digital Omnibus on AI, 3, 19, App F
+- Digital Transformation Agency (Australia), AI model clauses, 18
 - DILEMA project, 12
 - Double governance problem, 10
 - Due diligence and due care, P, 1, 2, 5, 10, 14, 17, 18, 19, 21, 22, App D, App F, App N
@@ -4719,11 +4737,13 @@ The glossary gives each defined or load-bearing term as the book states it, in t
   - Article 50, 3, App E
   - Article 73, 20, App D, App F
   - Article 85, 13, 17, 18
+- EU model contractual clauses for AI procurement, 18
 - Evidence hierarchy, 21
 - Evidence pipeline, 3, 4, 5, 6, 7, 8, 12, 14, 16, 20, 21, C, App E
 - Exception reports, 1, 3, 21, 22
 - Executive Order of 11 December 2025, 3
 - EY, 15
+- Ezekiel, Jonah, 12
 - Fairness impossibility results, 20
 - Familiar, C
 - Federal Trade Commission Act, 17
@@ -4739,6 +4759,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - Fruit of the poisonous tree, 21
 - Fundamental Rights Impact Assessment (FRIA), 1, 5, 19, 20, App D, App E, App F
 - Galbraith, John Kenneth, 14, E, App H
+- *Garcia v. Character Technologies*, 13
 - GDPR, 17, 18, 20, App F
   - Article 5(2) accountability principle, 20
   - Article 33, 20
@@ -4818,6 +4839,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - Medical materialism, 21
 - Mens rea, 13
 - MITRE ATLAS, 21, 22
+- *Mobley v. Workday*, 13
 - *Moffatt v. Air Canada*, 13, 15
 - Moskowitz, Howard, E
 - Naur, Peter, 17
@@ -4872,6 +4894,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 - TEVV, 9, 19, 21, 22, App D, App E
 - Texas Responsible Artificial Intelligence Governance Act, 3
 - Three Lines Model, 6, 8, 14, 16, C, App D, App E
+- Tonelli, Lexie, 12
 - Trompenaars, Fons, 10
   - corporate culture typology, 10
   - universalism and particularism, 10
