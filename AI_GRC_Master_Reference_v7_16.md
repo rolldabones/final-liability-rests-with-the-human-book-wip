@@ -1,6 +1,6 @@
 # AI GRC Master Reference File: Version 7.16
 
-> **A dated edition from 26 November 2026.** Version 7.16 is the last: this file is not updated after it. It states the law as verified on the dates it carries, and no later. Verify every statement of law, regulation or standard against a current primary source before relying on it. The maintained statement of law in this account is [ai-governance-for-boards](https://github.com/rolldabones/ai-governance-for-boards); see [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md).
+> **A dated edition from 26 November 2026.** Version 7.16 is the last: this file is not updated after it, except that its statements of European Union law were corrected in place on 28 December 2026 (see the note of that date). It states the law as verified on the dates it carries, and no later. Verify every statement of law, regulation or standard against a current primary source before relying on it. The maintained statement of law in this account is [ai-governance-for-boards](https://github.com/rolldabones/ai-governance-for-boards); see [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md).
 
 ## Knowledge Base for AI-Assisted Governance, Risk Management and Compliance Drafting
 
@@ -23,6 +23,21 @@
 **C6. Colorado.** SB 26-189 (signed 14 May 2026, effective 1 January 2027) repeals and reenacts SB 24-205. Enforcement of both is stayed in *X.AI LLC v. Weiser*, No. 1:26-cv-01515-DDD-CYC (D. Colo. Apr. 27, 2026) (minute order, ECF No. 24): the defendant shall not initiate enforcement, including an investigation, for alleged violations of SB24-205 "(or any legislation replacing or amending SB24-205 enacted during this legislative session)" that occurred or may occur on or before 14 days after the court rules on xAI's forthcoming motion for a preliminary injunction. SB 26-189 was enacted in that session to replace SB 24-205, so it is within the stay. xAI is to file that motion within 28 days after final adoption of the rules implementing SB24-205 or any replacement legislation. No such motion appears on the docket as last updated 9 November 2026 (read 10 November 2026 (KST) through the Civil Rights Litigation Clearinghouse). Source: the minute order as entered, read 10 November 2026 (KST). The Chatbot Safety Act, HB 26-1263, was signed 29 May 2026 (corrected 15 October 2026); the act took effect 12 August 2026 and its operator duties apply from 1 January 2027 (corrected 20 October 2026). See Part 12.
 
 **C7. EU AI Liability Directive.** Withdrawn; the withdrawal notice was published in the Official Journal on 6 October 2025 (C/2025/5423). The revised Product Liability Directive (Directive (EU) 2024/2853) is the operative EU liability instrument for AI-enabled products. See Part 12.
+
+### Correction note, 28 December 2026 (KST), Version 7.16
+
+*Corrections to statements of European Union law, made in place on Michael Paik's instruction of 28 December 2026. The version does not move and nothing else is updated. Read on 28 December 2026 (KST) at the Publications Office of the European Union: Regulation (EU) 2024/1689, consolidated text of 27 July 2026, and Regulation (EU) 2016/679, consolidated text of 4 May 2016.*
+
+- **Part 0 and Appendix E.** Substantial modification follows Article 3(23). The actor analysis now asks whether the organization has put its name or trademark on a high-risk system (Article 25(1)(a)), limits Article 25(1)(b) to systems that are and remain high-risk, states Article 25(1)(c) and applies the obligations of the role or roles found. The impact assessment trigger in Part 0 follows Article 27(1) and is added to Appendix E.
+- **Parts 1.2 and 12.** Territorial scope follows Article 2(1)(a) to (c).
+- **Part 1, definitions.** The provider definition includes an organization that has a system developed (Article 3(3)).
+- **Part 3.6.** The data protection officer, where designated, advises on every impact assessment (GDPR Article 35(2)).
+- **Part 4 and Appendix D.** Conformity assessment is separated from the Chapter III, Section 2 requirements; the social scoring and crime prediction entries follow Article 5(1)(c) and (d).
+- **Parts 6.8 and 19.1.** Annex III, point 2 systems are registered at national level (Article 49(5)); the Article 49(2) registration is added. The statement that provider registration is a prerequisite for every deployment is struck: Article 26(8) binds public authority deployers.
+- **Parts 8.3 and 19.2 and Appendix A.** The provider reports under Article 73; the deployer's duties are those of Article 26(5). The two-day limit also covers an Article 3(49)(b) incident. GDPR Article 33(1) is stated with its conditions.
+- **Part 10.5.** The three grounds of Article 25(1) are stated as enacted, and the Article 43(4) rule on predetermined changes to systems that continue to learn is added.
+- **Part 20.1.** Critical digital infrastructure is added to the Annex III, point 2 exception.
+- **Parts 21.1 and 21.2 and Appendix A.** The AI Office's exclusive competence under Article 75(1), the Article 99(4)(da) fine tier and the lower cap for small mid-cap enterprises (Article 99(6a)) are added.
 
 ### Amendment note, 18 November 2026 (KST), Version 7.16
 
@@ -191,33 +206,33 @@ This file is organized by governance function, but drafting is usually organized
 
 **Step 1: Did the organization develop the AI system (or have it developed) and place it on the market or put it into service under its own name or trademark?**
 
-Yes → Organization is a **Provider** for this system. Full provider obligations apply. See Part 19.1 for the core EU AI Act high-risk provider obligation stack and Part 19.4 for GPAI provider obligations. Proceed to Step 5 to assess high-risk scope.
+Yes → Organization is a **Provider** for this system. The provider obligations that match the system’s classification apply. See Part 19.1 for the core EU AI Act high-risk provider obligation stack and Part 19.4 for GPAI provider obligations. If the organization also uses the system under its own authority, it is a **Deployer** of it as well (Article 3(4); see Part 19.3). Proceed to Step 5 to assess high-risk scope.
 
 No → Proceed to Step 2.
 
 **Step 2: Is the organization using an AI system developed by a third party under the organization’s own authority?**
 
-Yes → Organization is a **Deployer** for this system. See Part 19.2 for deployer obligations under Article 26. Proceed to Step 3.
+Yes → Organization is a **Deployer** for this system. See Part 19.2 for deployer obligations under Article 26. If the organization has put its name or trademark on a high-risk system already placed on the market or put into service, it is considered a **Provider** of that system (Article 25(1)(a)): return to Step 1 pathway. Otherwise proceed to Step 3.
 
-No → The organization may be outside the actor taxonomy (e.g., affected person). Assess whether the system falls within scope at all.
+No → If the organization supplies a high-risk system already placed on the market or put into service and has put its name or trademark on it, it is considered a **Provider** of that system (Article 25(1)(a)): return to Step 1 pathway. A distributor, importer or other third party can also become a provider under Article 25(1)(b) or (c): apply those tests in Steps 3 and 4. Otherwise the organization may be an importer or distributor, or outside the actor taxonomy (e.g., affected person). Assess whether the system falls within scope at all.
 
 **Step 3: Has the organization made or does it intend to make a substantial modification to the AI system?**
 
-“Substantial modification”, defined at Article 3, point (23), with its value-chain consequences at Article 25, means a material change to intended purpose, a change that would affect compliance with Chapter III requirements, or retraining that materially alters performance or risk profile. See Part 10.5 for the full substantial-modification analysis.
+“Substantial modification”, defined at Article 3, point (23), with its value-chain consequences at Article 25, means a change made after the system is placed on the market or put into service that the provider did not foresee or plan in the initial conformity assessment and that either affects compliance with Chapter III, Section 2 or modifies the intended purpose for which the system was assessed. See Part 10.5 for the full substantial-modification analysis.
 
-Yes, substantial modification made or intended → Organization becomes a **Provider** for the modified system. Return to Step 1 pathway.
+Yes, and the system is high-risk before and after the change → Organization becomes a **Provider** for the modified system (Article 25(1)(b)). Return to Step 1 pathway.
 
-No → Remain as **Deployer**. Proceed to Step 4.
+No, or the system is not high-risk both before and after the change → The role found at Step 2 stands at this step. Proceed to Step 4.
 
 **Step 4: Does the organization’s intended use fall within the system’s intended purpose as defined by the provider?**
 
-Yes → Organization is using the system as a Deployer in scope of its intended purpose.
+Yes → The use is within the intended purpose and the role found at Step 2 stands. Proceed to Step 5.
 
-No → Organization is using the system outside its intended purpose. This is treated as a material modification. Assess whether it constitutes a substantial modification triggering provider obligations under Article 25.
+No → Organization is using the system outside its intended purpose. If the changed purpose makes a system that was not high-risk into a high-risk one, the organization is considered its **Provider** (Article 25(1)(c)). If the system was already high-risk, assess whether the change is a substantial modification (Article 25(1)(b)). If it is not, the role found at Step 2 stands, but a deployer of a high-risk system must use it in accordance with the instructions for use (Article 26(1)). Proceed to Step 5.
 
 **Step 5: Does the system fall within EU AI Act Annex III high-risk AI system categories?**
 
-Yes → Both provider and deployer obligations specific to high-risk systems apply. Document the specific Annex III entry and associated obligations. Assign internal High Impact classification regardless of other classification factors. For deployers that are public bodies, private entities providing public services, or private entities operating in credit or insurance AI, a Fundamental Rights Impact Assessment under Article 27 is also required; see Part 20.
+Yes → The high-risk obligations of the role or roles found at Steps 1 to 4 apply, unless the system meets the conditions of Article 6(3) and the provider has documented that assessment (Article 6(4)). A system that profiles natural persons is always high-risk. Document the specific Annex III entry and associated obligations. Assign internal High Impact classification regardless of other classification factors. A Fundamental Rights Impact Assessment under Article 27 is also required of deployers that are bodies governed by public law or private entities providing public services (Annex III, point 2 systems excepted) and of deployers of the creditworthiness, credit scoring, life insurance and health insurance systems in Annex III, points 5(b) and (c); see Part 20.
 
 No → The system is not high-risk under Annex III. Assess whether any transparency or sector-specific obligations apply under applicable law, and assign the appropriate internal impact classification.
 
@@ -239,7 +254,7 @@ Low-risk or experimental AI activities may be granted time-limited exceptions wh
 
 AI governance documents produced using this reference should be aligned to the following frameworks as applicable. Drafters should identify which frameworks are mandatory (by law or contract) and which are voluntary but material to the organization’s assurance posture.
 
-**EU AI Act (Regulation 2024/1689).** The primary binding AI regulation for organizations placing AI systems on the EU market or using AI systems to affect persons in the EU. Establishes a risk-based classification of AI systems (unacceptable risk, high risk, limited transparency risk and minimal risk), mandatory requirements for high-risk AI systems, obligations for providers and deployers and a framework for general-purpose AI models. Its obligations enter application in phases, with prohibited practices and AI literacy obligations first (Article 4 having been replaced by Regulation (EU) 2026/1744 with a duty to take measures to support the development of AI literacy, rather than to ensure a sufficient level of it), then general-purpose AI model obligations, then the full high-risk requirements. The phase-in schedule has been the subject of legislative adjustment and may be revised again, so this reference cites obligations by article rather than by date; drafters should verify the current application timeline against the primary source before relying on any specific date.
+**EU AI Act (Regulation 2024/1689).** The primary binding AI regulation for organizations that place AI systems on the EU market or put them into service there, for deployers established or located in the EU and for providers and deployers in third countries whose systems’ output is used in the EU (Article 2(1)). Establishes a risk-based classification of AI systems (unacceptable risk, high risk, limited transparency risk and minimal risk), mandatory requirements for high-risk AI systems, obligations for providers and deployers and a framework for general-purpose AI models. Its obligations enter application in phases, with prohibited practices and AI literacy obligations first (Article 4 having been replaced by Regulation (EU) 2026/1744 with a duty to take measures to support the development of AI literacy, rather than to ensure a sufficient level of it), then general-purpose AI model obligations, then the full high-risk requirements. The phase-in schedule has been the subject of legislative adjustment and may be revised again, so this reference cites obligations by article rather than by date; drafters should verify the current application timeline against the primary source before relying on any specific date.
 
 **NIST AI Risk Management Framework (AI RMF 1.0).** A voluntary US framework organized around four core functions: GOVERN, MAP, MEASURE and MANAGE. Provides a structured approach to AI risk identification, assessment and treatment. Its TEVV (Test, Evaluation, Validation and Verification) methodology is incorporated in Part 5 of this reference. Widely referenced in US federal procurement and increasingly in commercial AI assurance.
 
@@ -287,7 +302,7 @@ The definitions of AI Incident, Near-Miss and AI Hazard in this reference are wo
 
 **AI Governance Lead.** The senior leader responsible for coordinating AI governance implementation across the organization, maintaining the policy framework, facilitating governance committees, overseeing incident response and reporting to executive leadership on AI governance matters. Functionally equivalent to the AI Officer role emerging in some jurisdictions.
 
-**Provider.** An organization that develops an AI system or GPAI model and places it on the market or puts it into service under its own name or trademark, whether for payment or free of charge. (EU AI Act Article 3(3).)
+**Provider.** An organization that develops an AI system or GPAI model, or has one developed, and places it on the market or puts it into service under its own name or trademark, whether for payment or free of charge. (EU AI Act Article 3(3).)
 
 **Deployer.** An organization that uses an AI system under its own authority, except where used for personal non-professional activity. (EU AI Act Article 3(4).) Most organizations acquiring third-party AI systems are deployers under the EU AI Act and carry specific obligations.
 
@@ -577,7 +592,7 @@ Advises on legal and regulatory requirements affecting AI systems. Evaluates thi
 
 ### 3.6 Data Protection Officer
 
-Oversees data privacy controls for AI systems and ensures compliance with applicable data protection regulations, including GDPR Article 22 obligations where AI is involved in automated decision-making affecting natural persons. Must be consulted on Data Protection Impact Assessments for AI systems processing personal data at scale or presenting elevated privacy risk. Coordinates with the Operational Committee on data handling matters.
+Oversees data privacy controls for AI systems and ensures compliance with applicable data protection regulations, including GDPR Article 22 obligations where AI is involved in automated decision-making affecting natural persons. Where designated, must be consulted on every Data Protection Impact Assessment (GDPR Article 35(2)). Coordinates with the Operational Committee on data handling matters.
 
 ### 3.7 Internal Audit
 
@@ -637,7 +652,7 @@ Systems that influence significant decisions, process personal or sensitive data
 
 Systems that make or substantially determine consequential decisions affecting rights, safety, financial standing or access to essential services. This includes systems operating autonomously in high-stakes contexts, processing highly sensitive data at scale, falling within regulatory high-risk designation or presenting significant potential for serious harm. Examples include recruitment screening, credit decisioning, healthcare diagnostics, law enforcement applications and autonomous agent systems with real-world action authority.
 
-**Minimum Governance Requirements:** All Medium Impact requirements. AI Governance Committee approval. Independent external validation before deployment. Comprehensive risk treatment plan. Documented human oversight arrangements with explicit oversight mode assignment (HITL, HOTL or HIC). Tested intervention and override procedures. Societal impact assessment. Post-deployment review at defined intervals. Periodic external audit. For EU AI Act high-risk systems, full compliance with Chapter III Section 2 requirements including conformity assessment, technical documentation (Annex IV), logging and record-keeping, transparency and instructions for use, human oversight measures and accuracy, robustness and cybersecurity requirements.
+**Minimum Governance Requirements:** All Medium Impact requirements. AI Governance Committee approval. Independent external validation before deployment. Comprehensive risk treatment plan. Documented human oversight arrangements with explicit oversight mode assignment (HITL, HOTL or HIC). Tested intervention and override procedures. Societal impact assessment. Post-deployment review at defined intervals. Periodic external audit. For EU AI Act high-risk systems, a completed conformity assessment (Article 43) and full compliance with the Chapter III, Section 2 requirements. Those requirements include technical documentation (Annex IV), logging and record-keeping, transparency and instructions for use, human oversight measures and accuracy, robustness and cybersecurity.
 
 #### Prohibited Uses
 
@@ -647,7 +662,7 @@ The organization will not deploy AI that violates applicable laws, makes fully a
 
 - AI systems that exploit vulnerabilities of specific groups based on age, disability or social or economic situation.
 
-- Social scoring systems that evaluate or classify natural persons based on social behavior or inferred personal characteristics in ways that cause unjustified or disproportionate harm.
+- Social scoring systems that evaluate or classify natural persons based on social behavior or personal characteristics where the score leads to detrimental treatment that is unjustified or disproportionate, or that occurs in a social context unrelated to the one the data came from.
 
 - Real-time remote biometric identification systems in publicly accessible spaces for law enforcement purposes, except in the limited circumstances permitted by applicable law.
 
@@ -657,7 +672,7 @@ The organization will not deploy AI that violates applicable laws, makes fully a
 
 - AI systems that create or expand facial recognition databases through untargeted scraping.
 
-- AI systems intended to be used for individual criminal risk assessment based solely on profiling.
+- AI systems intended to be used for individual criminal risk assessment based solely on profiling or on assessing personality traits and characteristics.
 
 - AI systems that generate or manipulate realistic images, video, audio or similar material depicting an identifiable natural person's intimate parts, or an identifiable natural person engaged in sexually explicit activity, without that person's freely-given, specific, informed, unambiguous and explicit consent (Article 5(1)(ba), inserted by Regulation (EU) 2026/1744). The provider-side prohibition is scoped by Article 5(1a)(a) and the deployer-side prohibition by Article 5(1a)(b); Article 5(1b) excludes manipulation that does not increase exposure of depicted intimate parts or alter the nature of depicted sexually explicit activity.
 
@@ -995,7 +1010,7 @@ Deployed AI systems must be subject to ongoing post-market surveillance to ident
 
 - Periodic formal review of the system’s continued fitness for purpose and compliance.
 
-For EU AI Act high-risk AI systems, post-market surveillance must be conducted in accordance with Article 72 and must include reporting of serious incidents and malfunctions to relevant market surveillance authorities.
+For EU AI Act high-risk AI systems, the provider conducts post-market monitoring in accordance with Article 72 and reports serious incidents under Article 73 (see Part 8.3).
 
 ### 6.7 Quality Management System
 
@@ -1027,7 +1042,7 @@ Where an organization is both a provider and a deployer of the same AI system (f
 
 ### 6.8 EU Database Registration
 
-Providers of high-risk AI systems listed in EU AI Act Annex III must register themselves and their systems in the EU database established under Article 71 before placing those systems on the market or putting them into service. Deployers that are public authorities, Union institutions, bodies, offices or agencies (or persons acting on their behalf) must also register themselves, select the system and register their use of it in the same database before putting it into service. Private sector deployers do not have a general obligation to register their use of acquired high-risk AI systems in the EU database, though registration by the provider is a prerequisite for lawful deployment.
+Providers of high-risk AI systems listed in EU AI Act Annex III, other than the critical infrastructure systems in point 2, must register themselves and their systems in the EU database established under Article 71 before placing those systems on the market or putting them into service. Deployers that are public authorities, Union institutions, bodies, offices or agencies (or persons acting on their behalf) must also register themselves, select the system and register their use of it in the same database before putting it into service or using it, with the same exception. Point 2 systems are registered at national level (Article 49(5)). A provider that has concluded under Article 6(3) that its Annex III system is not high-risk must still register it (Article 49(2)). Private sector deployers do not have a general obligation to register their use of acquired high-risk AI systems in the EU database. A public authority deployer may not use a system that has not been registered (Article 26(8)).
 
 Registration is a mandatory pre-market step, not a post-deployment formality. The AI inventory maintained under Part 14 of this reference should record EU database registration status and registration identifiers as mandatory fields for all High Impact systems that fall within Annex III scope.
 
@@ -1121,7 +1136,7 @@ Incident management must define severity levels and corresponding response requi
 
 Where an AI incident may trigger mandatory notification obligations under applicable law, Legal and Compliance must be involved immediately. Relevant notification obligations include:
 
-- **EU AI Act Article 73.** Providers and, where applicable, deployers of high-risk AI systems must notify the relevant national market surveillance authority of any serious incident. Notification timelines are tiered by incident type and are measured in calendar days, not working days:
+- **EU AI Act Article 73.** Providers of high-risk AI systems must report any serious incident to the market surveillance authority of the Member State where it occurred, or to the AI Office where the system is within its competence (Article 75(1a)). A deployer that identifies a serious incident immediately informs first the provider, then the importer or distributor and the market surveillance authorities; Article 73 applies to the deployer, mutatis mutandis, where it cannot reach the provider (Article 26(5)). Notification timelines are tiered by incident type and are measured in calendar days, not working days:
 
 - **Standard serious incidents:** Not later than 15 calendar days after the provider or deployer becomes aware of the incident. (Article 73(2).)
 
@@ -1129,7 +1144,7 @@ Where an AI incident may trigger mandatory notification obligations under applic
 
 - **Death of a person:** Not later than 10 calendar days after awareness. (Article 73(4).) In all three tiers, the report must be made immediately after a causal link (or reasonable likelihood of a causal link) between the AI system and the incident is established. An initial incomplete report is permitted, followed by a complete report.
 
-- **GDPR Article 33.** Personal data breaches must be notified to the supervisory authority within 72 hours of becoming aware.
+- **GDPR Article 33.** Personal data breaches must be notified to the supervisory authority without undue delay and, where feasible, within 72 hours of becoming aware, unless the breach is unlikely to result in a risk to the rights and freedoms of natural persons.
 
 - **Sector-specific requirements.** Financial services, healthcare and critical infrastructure sectors may have additional incident notification obligations. Legal and Compliance must maintain a current registry of applicable notification requirements.
 
@@ -1271,11 +1286,11 @@ System Owners are responsible for ongoing oversight of third-party AI systems, i
 
 ### 10.5 Supply Chain: When a Deployer Becomes a Provider
 
-EU AI Act Article 25 addresses the allocation of responsibilities along the AI value chain. This provision has significant practical consequences for organizations that modify, integrate or extend third-party AI systems. Any organization that substantively modifies a high-risk AI system is treated as a provider under the Act and must fulfill the full provider obligation stack.
+EU AI Act Article 25 addresses the allocation of responsibilities along the AI value chain. This provision has significant practical consequences for organizations that modify, integrate or extend third-party AI systems. Any organization that makes a substantial modification (Article 3(23)) to a high-risk AI system that remains high-risk is considered a provider of it and is subject to the provider obligations in Article 16.
 
-A deployer becomes a provider when it: places a high-risk AI system on the market or puts it into service under its own name or trademark; makes a substantial modification to a high-risk AI system already on the market; or changes the intended purpose of a system in a way that brings it within the scope of high-risk designation.
+A deployer becomes a provider when it: puts its name or trademark on a high-risk AI system already placed on the market or put into service (Article 25(1)(a)); makes a substantial modification to such a system so that it remains high-risk (Article 25(1)(b)); or changes the intended purpose of a system that was not high-risk so that it becomes high-risk (Article 25(1)(c)).
 
-**Governance implications.** Organizations must assess, before any modification or integration activity, whether that activity crosses the provider threshold. The assessment must be documented. Modifications that are considered substantial include: retraining on new data that materially changes performance or scope; integrating the system into a new use case that differs from the original intended purpose; extending outputs to affect new categories of persons; or materially altering the human oversight configuration.
+**Governance implications.** Organizations must assess, before any modification or integration activity, whether that activity crosses the provider threshold. The assessment must be documented. The test is Article 3(23): a change the provider did not foresee or plan in the initial conformity assessment that affects compliance with Chapter III, Section 2 or modifies the assessed intended purpose. For a system that continues to learn after it is placed on the market or put into service, changes the provider predetermined at that assessment and recorded in the technical documentation are not substantial (Article 43(4)). Changes to assess against that test include: retraining on new data that materially changes performance or scope; integrating the system into a new use case that differs from the original intended purpose; extending outputs to affect new categories of persons; or materially altering the human oversight configuration.
 
 **Contractual implications.** Where the organization’s position in the value chain is as a deployer integrating a provider’s system, contracts with AI providers must address: what modifications the deployer is and is not permitted to make; which party assumes provider obligations if a modification is made; and what information the provider will supply to enable the deployer to meet its own deployer obligations under Article 26.
 
@@ -1325,7 +1340,7 @@ Organizations operating AI systems across multiple jurisdictions must maintain a
 
 **Key cross-border considerations:**
 
-*EU AI Act.* Applies to providers placing AI systems on the EU market and deployers using AI systems to affect persons in the EU, regardless of where the provider or deployer is established. Extraterritorial in practical effect.
+*EU AI Act.* Applies to providers placing AI systems on the EU market or putting them into service there, wherever they are established; to deployers established or located in the EU; and to providers and deployers in third countries where the system’s output is used in the EU (Article 2(1)(a) to (c)). Extraterritorial in practical effect.
 
 *GDPR and EU data protection law.* Applies to processing of personal data of EU data subjects. GDPR Article 22 creates specific obligations around solely automated decision-making with significant effects on individuals. DPIAs are required under GDPR Article 35 for high-risk processing activities, which typically include large-scale AI applications.
 
@@ -1534,7 +1549,7 @@ A provider places a high-risk AI system on the market or puts it into service un
 
 - Keep technical documentation for at least ten years from the date the system is placed on the market or put into service (Article 18).
 
-- Register the system in the EU database before market placement (Article 49; see Part 6.8).
+- Register an Annex III system in the EU database before market placement, or at national level for an Annex III, point 2 system (Article 49; see Part 6.8).
 
 - Conduct conformity assessment (Article 43).
 
@@ -1542,7 +1557,7 @@ A provider places a high-risk AI system on the market or puts it into service un
 
 ### 19.2 Deployer Obligations (High-Risk AI Systems)
 
-A deployer uses a high-risk AI system under its own authority in the EU. Core deployer obligations include:
+A deployer uses a high-risk AI system under its own authority (Article 3(4)). Part 12 states the territorial scope. Core deployer obligations include:
 
 - Use the system only in accordance with the provider’s instructions for use (Article 26(1)).
 
@@ -1550,7 +1565,7 @@ A deployer uses a high-risk AI system under its own authority in the EU. Core de
 
 - Ensure input data is relevant and representative for the system’s intended purpose, to the extent data is under the deployer’s control (Article 26(4)).
 
-- Monitor the operation of the system on the basis of the instructions for use and inform the provider of serious risks or incidents identified (Article 26(5)).
+- Monitor the operation of the system on the basis of the instructions for use and inform the provider where relevant. Where use in accordance with the instructions may present a risk within Article 79(1), inform the provider or distributor and the market surveillance authority without undue delay and suspend use. On identifying a serious incident, immediately inform first the provider, then the importer or distributor and the market surveillance authorities (Article 26(5)).
 
 - Keep automatically generated logs for at least six months unless otherwise required by applicable law (Article 26(6)).
 
@@ -1558,11 +1573,11 @@ A deployer uses a high-risk AI system under its own authority in the EU. Core de
 
 - Register use of the system in the EU database where required (Article 49).
 
-Deployers do not bear primary technical conformity obligations, but they do bear responsibility for the appropriateness of deployment and human oversight. A deployer that modifies a system or deploys it outside its intended purpose may become a provider with the full provider obligation stack (Article 25(see Part 10.5)).
+Deployers do not bear primary technical conformity obligations, but they do bear responsibility for the appropriateness of deployment and human oversight. A deployer that puts its name or trademark on a high-risk system, makes a substantial modification to one that remains high-risk or changes the intended purpose of another system so that it becomes high-risk is considered its provider, with the obligations in Article 16 (Article 25(1); see Part 10.5).
 
 ### 19.3 Organizations That Are Both Provider and Deployer
 
-Many organizations will simultaneously be providers of some AI systems (those they develop) and deployers of others (those they acquire). For each AI system in the portfolio, the organization must determine which obligations apply and assign compliance responsibility accordingly. The AI system inventory (Part 14.1) must record the organization’s actor designation for each system. Where the organization is both provider and deployer of the same system (developed in-house and deployed internally), provider obligations apply in full.
+Many organizations will simultaneously be providers of some AI systems (those they develop) and deployers of others (those they acquire). For each AI system in the portfolio, the organization must determine which obligations apply and assign compliance responsibility accordingly. The AI system inventory (Part 14.1) must record the organization’s actor designation for each system. Where the organization is both provider and deployer of the same system (developed in-house and deployed internally), provider obligations apply in full and the deployer obligations in Part 19.2 apply to its use of the system.
 
 ### 19.4 GPAI Model Provider Obligations
 
@@ -1598,7 +1613,7 @@ The Fundamental Rights Impact Assessment (FRIA) is a mandatory pre-deployment ob
 
 The FRIA obligation applies to deployers that are:
 
-- Bodies governed by public law or private entities providing public services (covering all Annex III high-risk AI systems except those used as safety components in critical infrastructure management (road traffic, water, gas, heating or electricity supply)).
+- Bodies governed by public law or private entities providing public services (covering all Annex III high-risk AI systems except those in point 2: safety components in the management and operation of critical digital infrastructure, road traffic or the supply of water, gas, heating or electricity).
 
 - Deployers using AI systems for creditworthiness evaluation, credit scoring or risk assessment and pricing in life and health insurance (referenced in Annex III points 5(b) and (c)), regardless of whether the deployer is a public body.
 
@@ -1658,23 +1673,25 @@ Enforcement under the EU AI Act is distributed across three layers.
 
 **The EU AI Office.** Established within the European Commission, the AI Office has direct enforcement authority over providers of GPAI models. It can conduct investigations, issue decisions and impose fines on GPAI model providers under Article 101. The AI Office also coordinates cross-border enforcement among national authorities ~~and maintains the GPAI model registry~~ (struck 15 October 2026 (KST): the Act establishes no registry of general-purpose AI models; the Article 71 EU database covers high-risk AI systems).
 
-**National Market Surveillance Authorities.** Each EU Member State designates national market surveillance authorities responsible for enforcing AI Act requirements for high-risk AI systems within their jurisdiction. These authorities can: conduct market surveillance and inspections; require providers and deployers to provide documentation; order corrective actions including withdrawal or recall; impose fines within the limits set by Article 99; and refer matters to the AI Office where GPAI models are involved. The national authority with primary jurisdiction is generally the authority of the Member State where the serious incident occurred or where the provider is established.
+The AI Office is also exclusively competent for two groups of AI systems, as regards their providers (Article 75(1)): systems based on a GPAI model developed by the same provider or undertaking, with exceptions for products under Annex I legislation, Annex III, point 2 systems, certain systems of law enforcement authorities, border authorities and financial institutions, and point 8 systems for the administration of justice; and systems that are, or are integrated into, a designated very large online platform or search engine. A deployer of such a system falls within that competence only where it is also the provider or part of the same undertaking.
+
+**National Market Surveillance Authorities.** Each EU Member State designates national market surveillance authorities responsible for enforcing AI Act requirements within their jurisdiction, except where the AI Office is exclusively competent under Article 75(1). These authorities can: conduct market surveillance and inspections; require providers and deployers to provide documentation; order corrective actions including withdrawal or recall; impose fines within the limits set by Article 99; and refer matters to the AI Office where GPAI models are involved. The national authority with primary jurisdiction is generally the authority of the Member State where the serious incident occurred or where the provider is established.
 
 **Notified Bodies.** Accredited conformity assessment bodies designated by Member States to conduct third-party conformity assessments for AI systems that require them: biometric systems under Annex III, point 1, where the provider has not applied harmonized standards or common specifications in full and so follows the Annex VII procedure (Article 43(1)), and systems covered by Annex I, Section A legislation that requires third-party assessment (Article 43(3)). Annex VII is a procedure, not a list of categories. Notified bodies are not enforcement authorities but play a gatekeeping role in the market access pathway for certain high-risk AI systems.
 
 ### 21.2 Fine Structure: EU AI Act Article 99
 
-Fines under the EU AI Act are structured in three tiers. All tiers use a “higher of” calculation (amount or percentage of worldwide annual turnover) except for SMEs, for which the “lower of” calculation applies.
+Fines under the EU AI Act are structured in three tiers. All tiers use a “higher of” calculation (amount or percentage of worldwide annual turnover) except for SMEs, for which the “lower of” calculation applies in every tier (Article 99(6)), and small mid-cap enterprises, for which it applies in Tiers 2 and 3 (Article 99(6a)).
 
 **Tier 1: Prohibited Practices (Article 99(3)).** Non-compliance with Article 5 prohibited practices is subject to administrative fines of up to €35,000,000 or, if the offender is an undertaking, 7% of total worldwide annual turnover for the preceding financial year, whichever is higher.
 
-**Tier 2: Other Operator and Notified Body Obligations (Article 99(4)).** Non-compliance with obligations of providers (Article 16), authorized representatives (Article 22), importers (Article 23), distributors (Article 24), deployers (Article 26), notified bodies (Articles 31, 33(1), (3) and (4) and 34) and the transparency obligations of providers and deployers (Article 50) is subject to administrative fines of up to €15,000,000 or 3% of total worldwide annual turnover for the preceding financial year, whichever is higher.
+**Tier 2: Other Operator and Notified Body Obligations (Article 99(4)).** Non-compliance with obligations of providers (Article 16), authorized representatives (Article 22), importers (Article 23), distributors (Article 24), providers and operators under the value-chain duties of Article 25(2) and (4), deployers (Article 26), notified bodies (Articles 31, 33(1), (3) and (4) and 34) and the transparency obligations of providers and deployers (Article 50) is subject to administrative fines of up to €15,000,000 or 3% of total worldwide annual turnover for the preceding financial year, whichever is higher.
 
 **Tier 3: Incorrect Information (Article 99(5)).** Supplying incorrect, incomplete or misleading information to notified bodies or national competent authorities is subject to administrative fines of up to €7,500,000 or 1% of total worldwide annual turnover for the preceding financial year, whichever is higher.
 
 **GPAI Model Providers (Article 101).** Providers of GPAI models that intentionally or negligently infringe their obligations may be subject to fines of up to €15,000,000 or 3% of total worldwide annual turnover, whichever is higher.
 
-**SME modifier.** For SMEs and start-ups, fines apply up to the lower of the percentage and the stated amount, rather than the higher.
+**SME modifier.** For SMEs and start-ups, fines apply up to the lower of the percentage and the stated amount, rather than the higher. The same applies to small mid-cap enterprises for Tiers 2 and 3 only (Article 99(6a)).
 
 **Calibration factors.** When setting fine amounts, competent authorities must consider: the nature, gravity and duration of the infringement; the number of affected persons and level of damage; whether the offender has cooperated with authorities; prior infringements; any financial benefit obtained; and the level of damage caused to the public interest.
 
@@ -1856,7 +1873,7 @@ Following an acquisition involving AI systems, the acquiring organization must:
 
 - [ ] Agentic AI governance provisions including scope definition, authorization thresholds and multi-agent accountability
 
-- [ ] Incident management process with severity levels, escalation paths and regulatory notification timelines (three-tier: 15 calendar days, 10 calendar days for death, 2 calendar days for widespread infringement)
+- [ ] Incident management process with severity levels, escalation paths and regulatory notification timelines (three-tier: 15 calendar days, 10 calendar days for death, 2 calendar days for a widespread infringement or a serious incident under Article 3(49)(b))
 
 - [ ] Procurement and vendor management requirements including minimum contractual provisions and Article 25 supply chain analysis
 
@@ -1876,7 +1893,7 @@ Following an acquisition involving AI systems, the acquiring organization must:
 
 - [ ] Assurance and audit requirements including internal and external
 
-- [ ] Enforcement architecture understood: AI Office (GPAI), national market surveillance authorities (high-risk) and notified bodies (conformity assessment)
+- [ ] Enforcement architecture understood: AI Office (GPAI models and the Article 75(1) systems), national market surveillance authorities (other systems) and notified bodies (conformity assessment)
 
 - [ ] Penalty exposure assessed and documented: three-tier fine structure under Article 99
 
@@ -1968,7 +1985,7 @@ Following an acquisition involving AI systems, the acquiring organization must:
 
 The following tables map key governance framework elements to applicable regulatory and standards requirements. Drafters should use this crosswalk to confirm that policies address mandatory requirements where applicable regulatory frameworks are in scope.
 
-**EU AI Act: High-Risk AI System Requirements (Chapter III, Section 2): Provider Obligations:**
+**EU AI Act: High-Risk AI Systems (Chapter III, Sections 2, 3 and 5; Chapter IX): Provider Obligations:**
 
 | Requirement                             | EU AI Act Article | Addressed In                |
 |-----------------------------------------|-------------------|-----------------------------|
@@ -1994,7 +2011,7 @@ The following tables map key governance framework elements to applicable regulat
 | Use in accordance with instructions for use      | Art. 26(1) | Parts 7, 11  |
 | Human oversight assignment                       | Art. 26(2) | Part 11      |
 | Input data relevance and representativeness      | Art. 26(4) | Parts 4, 5   |
-| Monitoring and incident notification to provider | Art. 26(5) | Part 8       |
+| Monitoring, suspension of use and notice to provider and authorities | Art. 26(5) | Part 8       |
 | Log retention (minimum 6 months)                 | Art. 26(6) | Part 14      |
 | Fundamental Rights Impact Assessment             | Art. 27    | Part 20      |
 | EU database registration                         | Art. 49    | Part 6.8     |
@@ -2076,33 +2093,33 @@ Use this guide when analyzing an organization’s EU AI Act actor designation fo
 
 **Step 1: Did the organization develop the AI system (or have it developed) and place it on the market or put it into service under its own name or trademark?**
 
-- Yes → Organization is a **Provider** for this system. Full provider obligations apply.
+- Yes → Organization is a **Provider** for this system. The provider obligations that match the system’s classification apply. If the organization also uses the system under its own authority, it is a **Deployer** of it as well (Article 3(4); see Part 19.3). Proceed to Step 5 to assess high-risk scope.
 
 - No → Proceed to Step 2.
 
 **Step 2: Is the organization using an AI system developed by a third party under the organization’s own authority?**
 
-- Yes → Organization is a **Deployer** for this system. Deployer obligations under Article 26 apply. Proceed to Step 3.
+- Yes → Organization is a **Deployer** for this system. Deployer obligations under Article 26 apply where the system is high-risk. If the organization has put its name or trademark on a high-risk system already placed on the market or put into service, it is considered a **Provider** of that system (Article 25(1)(a)): return to Step 1 pathway. Otherwise proceed to Step 3.
 
-- No → Assess whether the system falls within scope at all.
+- No → If the organization supplies a high-risk system already placed on the market or put into service and has put its name or trademark on it, it is considered a **Provider** of that system (Article 25(1)(a)): return to Step 1 pathway. A distributor, importer or other third party can also become a provider under Article 25(1)(b) or (c): apply those tests in Steps 3 and 4. Otherwise assess whether the system falls within scope at all.
 
-**Step 3 (for Deployers): Has the organization made or does it intend to make a substantial modification to the AI system?**
+**Step 3 (for Deployers and other third parties): Has the organization made or does it intend to make a substantial modification to the AI system?**
 
-- Define “substantial modification” per Article 3, point (23), and the Article 25 value-chain consequences: material change to intended purpose; change that would affect compliance with Chapter III requirements; retraining that materially alters performance or risk profile.
+- Define “substantial modification” per Article 3, point (23): a change made after the system is placed on the market or put into service that the provider did not foresee or plan in the initial conformity assessment and that either affects compliance with Chapter III, Section 2 or modifies the intended purpose for which the system was assessed. The value-chain consequences are in Article 25.
 
-- Yes, substantial modification made or intended → Organization becomes a **Provider** for the modified system. Return to Step 1 pathway.
+- Yes, and the system is high-risk before and after the change → Organization becomes a **Provider** for the modified system (Article 25(1)(b)). Return to Step 1 pathway.
 
-- No → Remain as **Deployer**. Proceed to Step 4.
+- No, or the system is not high-risk both before and after the change → The role found at Step 2 stands at this step. Proceed to Step 4.
 
-**Step 4 (for Deployers): Does the organization’s intended use fall within the system’s intended purpose as defined by the provider?**
+**Step 4 (for Deployers and other third parties): Does the organization’s intended use fall within the system’s intended purpose as defined by the provider?**
 
-- Yes → Organization is using the system as a Deployer in scope of its intended purpose.
+- Yes → The use is within the intended purpose and the role found at Step 2 stands. Proceed to Step 5.
 
-- No → Organization is using the system outside its intended purpose. This is treated as a material modification. Assess whether it constitutes a substantial modification triggering provider obligations under Article 25.
+- No → Organization is using the system outside its intended purpose. If the changed purpose makes a system that was not high-risk into a high-risk one, the organization is considered its **Provider** (Article 25(1)(c)). If the system was already high-risk, assess whether the change is a substantial modification (Article 25(1)(b)). If it is not, the role found at Step 2 stands, but a deployer of a high-risk system must use it in accordance with the instructions for use (Article 26(1)). Proceed to Step 5.
 
 **Step 5: Does the system fall within EU AI Act Annex III high-risk AI system categories?**
 
-- Yes → Both provider and deployer obligations specific to high-risk systems apply. Document the specific Annex III entry and associated obligations. Assign internal High Impact classification regardless of other classification factors.
+- Yes → The high-risk obligations of the role or roles found at Steps 1 to 4 apply, unless the system meets the conditions of Article 6(3) and the provider has documented that assessment (Article 6(4)). A system that profiles natural persons is always high-risk. Document the specific Annex III entry and associated obligations. Assign internal High Impact classification regardless of other classification factors. A Fundamental Rights Impact Assessment under Article 27 is also required of deployers that are bodies governed by public law or private entities providing public services (Annex III, point 2 systems excepted) and of deployers of the systems in Annex III, points 5(b) and (c); see Part 20.
 
 - No → Assess whether any transparency or sector-specific obligations apply under applicable law.
 

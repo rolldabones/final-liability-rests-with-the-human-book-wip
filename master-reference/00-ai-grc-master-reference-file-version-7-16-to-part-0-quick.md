@@ -3,7 +3,7 @@
 <!-- nav:end -->
 # AI GRC Master Reference File: Version 7.16
 
-> **A dated edition from 26 November 2026.** Version 7.16 is the last: this file is not updated after it. It states the law as verified on the dates it carries, and no later. Verify every statement of law, regulation or standard against a current primary source before relying on it. The maintained statement of law in this account is [ai-governance-for-boards](https://github.com/rolldabones/ai-governance-for-boards); see [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md).
+> **A dated edition from 26 November 2026.** Version 7.16 is the last: this file is not updated after it, except that its statements of European Union law were corrected in place on 28 December 2026 (see the note of that date). It states the law as verified on the dates it carries, and no later. Verify every statement of law, regulation or standard against a current primary source before relying on it. The maintained statement of law in this account is [ai-governance-for-boards](https://github.com/rolldabones/ai-governance-for-boards); see [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md).
 
 ## Knowledge Base for AI-Assisted Governance, Risk Management and Compliance Drafting
 
@@ -26,6 +26,21 @@
 **C6. Colorado.** SB 26-189 (signed 14 May 2026, effective 1 January 2027) repeals and reenacts SB 24-205. Enforcement of both is stayed in *X.AI LLC v. Weiser*, No. 1:26-cv-01515-DDD-CYC (D. Colo. Apr. 27, 2026) (minute order, ECF No. 24): the defendant shall not initiate enforcement, including an investigation, for alleged violations of SB24-205 "(or any legislation replacing or amending SB24-205 enacted during this legislative session)" that occurred or may occur on or before 14 days after the court rules on xAI's forthcoming motion for a preliminary injunction. SB 26-189 was enacted in that session to replace SB 24-205, so it is within the stay. xAI is to file that motion within 28 days after final adoption of the rules implementing SB24-205 or any replacement legislation. No such motion appears on the docket as last updated 9 November 2026 (read 10 November 2026 (KST) through the Civil Rights Litigation Clearinghouse). Source: the minute order as entered, read 10 November 2026 (KST). The Chatbot Safety Act, HB 26-1263, was signed 29 May 2026 (corrected 15 October 2026); the act took effect 12 August 2026 and its operator duties apply from 1 January 2027 (corrected 20 October 2026). See Part 12.
 
 **C7. EU AI Liability Directive.** Withdrawn; the withdrawal notice was published in the Official Journal on 6 October 2025 (C/2025/5423). The revised Product Liability Directive (Directive (EU) 2024/2853) is the operative EU liability instrument for AI-enabled products. See Part 12.
+
+### Correction note, 28 December 2026 (KST), Version 7.16
+
+*Corrections to statements of European Union law, made in place on Michael Paik's instruction of 28 December 2026. The version does not move and nothing else is updated. Read on 28 December 2026 (KST) at the Publications Office of the European Union: Regulation (EU) 2024/1689, consolidated text of 27 July 2026, and Regulation (EU) 2016/679, consolidated text of 4 May 2016.*
+
+- **Part 0 and Appendix E.** Substantial modification follows Article 3(23). The actor analysis now asks whether the organization has put its name or trademark on a high-risk system (Article 25(1)(a)), limits Article 25(1)(b) to systems that are and remain high-risk, states Article 25(1)(c) and applies the obligations of the role or roles found. The impact assessment trigger in Part 0 follows Article 27(1) and is added to Appendix E.
+- **Parts 1.2 and 12.** Territorial scope follows Article 2(1)(a) to (c).
+- **Part 1, definitions.** The provider definition includes an organization that has a system developed (Article 3(3)).
+- **Part 3.6.** The data protection officer, where designated, advises on every impact assessment (GDPR Article 35(2)).
+- **Part 4 and Appendix D.** Conformity assessment is separated from the Chapter III, Section 2 requirements; the social scoring and crime prediction entries follow Article 5(1)(c) and (d).
+- **Parts 6.8 and 19.1.** Annex III, point 2 systems are registered at national level (Article 49(5)); the Article 49(2) registration is added. The statement that provider registration is a prerequisite for every deployment is struck: Article 26(8) binds public authority deployers.
+- **Parts 8.3 and 19.2 and Appendix A.** The provider reports under Article 73; the deployer's duties are those of Article 26(5). The two-day limit also covers an Article 3(49)(b) incident. GDPR Article 33(1) is stated with its conditions.
+- **Part 10.5.** The three grounds of Article 25(1) are stated as enacted, and the Article 43(4) rule on predetermined changes to systems that continue to learn is added.
+- **Part 20.1.** Critical digital infrastructure is added to the Annex III, point 2 exception.
+- **Parts 21.1 and 21.2 and Appendix A.** The AI Office's exclusive competence under Article 75(1), the Article 99(4)(da) fine tier and the lower cap for small mid-cap enterprises (Article 99(6a)) are added.
 
 ### Amendment note, 18 November 2026 (KST), Version 7.16
 
@@ -194,33 +209,33 @@ This file is organized by governance function, but drafting is usually organized
 
 **Step 1: Did the organization develop the AI system (or have it developed) and place it on the market or put it into service under its own name or trademark?**
 
-Yes → Organization is a **Provider** for this system. Full provider obligations apply. See Part 19.1 for the core EU AI Act high-risk provider obligation stack and Part 19.4 for GPAI provider obligations. Proceed to Step 5 to assess high-risk scope.
+Yes → Organization is a **Provider** for this system. The provider obligations that match the system’s classification apply. See Part 19.1 for the core EU AI Act high-risk provider obligation stack and Part 19.4 for GPAI provider obligations. If the organization also uses the system under its own authority, it is a **Deployer** of it as well (Article 3(4); see Part 19.3). Proceed to Step 5 to assess high-risk scope.
 
 No → Proceed to Step 2.
 
 **Step 2: Is the organization using an AI system developed by a third party under the organization’s own authority?**
 
-Yes → Organization is a **Deployer** for this system. See Part 19.2 for deployer obligations under Article 26. Proceed to Step 3.
+Yes → Organization is a **Deployer** for this system. See Part 19.2 for deployer obligations under Article 26. If the organization has put its name or trademark on a high-risk system already placed on the market or put into service, it is considered a **Provider** of that system (Article 25(1)(a)): return to Step 1 pathway. Otherwise proceed to Step 3.
 
-No → The organization may be outside the actor taxonomy (e.g., affected person). Assess whether the system falls within scope at all.
+No → If the organization supplies a high-risk system already placed on the market or put into service and has put its name or trademark on it, it is considered a **Provider** of that system (Article 25(1)(a)): return to Step 1 pathway. A distributor, importer or other third party can also become a provider under Article 25(1)(b) or (c): apply those tests in Steps 3 and 4. Otherwise the organization may be an importer or distributor, or outside the actor taxonomy (e.g., affected person). Assess whether the system falls within scope at all.
 
 **Step 3: Has the organization made or does it intend to make a substantial modification to the AI system?**
 
-“Substantial modification”, defined at Article 3, point (23), with its value-chain consequences at Article 25, means a material change to intended purpose, a change that would affect compliance with Chapter III requirements, or retraining that materially alters performance or risk profile. See Part 10.5 for the full substantial-modification analysis.
+“Substantial modification”, defined at Article 3, point (23), with its value-chain consequences at Article 25, means a change made after the system is placed on the market or put into service that the provider did not foresee or plan in the initial conformity assessment and that either affects compliance with Chapter III, Section 2 or modifies the intended purpose for which the system was assessed. See Part 10.5 for the full substantial-modification analysis.
 
-Yes, substantial modification made or intended → Organization becomes a **Provider** for the modified system. Return to Step 1 pathway.
+Yes, and the system is high-risk before and after the change → Organization becomes a **Provider** for the modified system (Article 25(1)(b)). Return to Step 1 pathway.
 
-No → Remain as **Deployer**. Proceed to Step 4.
+No, or the system is not high-risk both before and after the change → The role found at Step 2 stands at this step. Proceed to Step 4.
 
 **Step 4: Does the organization’s intended use fall within the system’s intended purpose as defined by the provider?**
 
-Yes → Organization is using the system as a Deployer in scope of its intended purpose.
+Yes → The use is within the intended purpose and the role found at Step 2 stands. Proceed to Step 5.
 
-No → Organization is using the system outside its intended purpose. This is treated as a material modification. Assess whether it constitutes a substantial modification triggering provider obligations under Article 25.
+No → Organization is using the system outside its intended purpose. If the changed purpose makes a system that was not high-risk into a high-risk one, the organization is considered its **Provider** (Article 25(1)(c)). If the system was already high-risk, assess whether the change is a substantial modification (Article 25(1)(b)). If it is not, the role found at Step 2 stands, but a deployer of a high-risk system must use it in accordance with the instructions for use (Article 26(1)). Proceed to Step 5.
 
 **Step 5: Does the system fall within EU AI Act Annex III high-risk AI system categories?**
 
-Yes → Both provider and deployer obligations specific to high-risk systems apply. Document the specific Annex III entry and associated obligations. Assign internal High Impact classification regardless of other classification factors. For deployers that are public bodies, private entities providing public services, or private entities operating in credit or insurance AI, a Fundamental Rights Impact Assessment under Article 27 is also required; see Part 20.
+Yes → The high-risk obligations of the role or roles found at Steps 1 to 4 apply, unless the system meets the conditions of Article 6(3) and the provider has documented that assessment (Article 6(4)). A system that profiles natural persons is always high-risk. Document the specific Annex III entry and associated obligations. Assign internal High Impact classification regardless of other classification factors. A Fundamental Rights Impact Assessment under Article 27 is also required of deployers that are bodies governed by public law or private entities providing public services (Annex III, point 2 systems excepted) and of deployers of the creditworthiness, credit scoring, life insurance and health insurance systems in Annex III, points 5(b) and (c); see Part 20.
 
 No → The system is not high-risk under Annex III. Assess whether any transparency or sector-specific obligations apply under applicable law, and assign the appropriate internal impact classification.
 

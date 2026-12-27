@@ -2,6 +2,19 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v1.14.1 (2026-12-28)
+
+Patch release, on Michael Paik's instruction and rulings of 28 December 2026 (KST): statements of law are corrected in the manuscript and in both appendix instruments. No doctrine, chapter title or argument changes. A further December release, on his instruction of the same day. Read on 28 December 2026 at the Publications Office of the European Union: Regulation (EU) 2024/1689, consolidated text of 27 July 2026, and Regulation (EU) 2016/679.
+
+- **Chapter 3:** *X.AI LLC v. Weiser* is no longer pending. xAI dismissed it on 18 December 2026 and it was terminated on 22 December. Whether the stay survives is Unknown. Docket read on 28 December 2026.
+- **Chapter 15:** the AI Act's obligations fall on the provider as well as the deployer. **Chapter 19:** the full conformity and documentation obligations are those of a provider of a high-risk system.
+- **Chapter 20:** the two-day limit for reporting a serious incident also covers a serious and irreversible disruption of critical infrastructure (Article 73(3)).
+- **Appendix D, D10, and Appendix F, F6:** the deployer informs the provider first, then the others (Article 26(5)); the Article 73 limits reach it only where the provider cannot be reached.
+- **Glossary:** Serious incident has the four limbs of Article 3(49).
+- **`AI_GRC_Master_Reference_v7_16.md`** and **`AI_Audit_Due_Diligence_Checklist_v5_5.md`:** corrected in place. Both stay dated editions, so versions and filenames do not move. Each carries a correction note of this date that lists its changes.
+- **`manuscript/`** and **`master-reference/`:** changed with their files of record and verified to rebuild them byte for byte (manuscript 908,923 bytes).
+- README masthead, verification table, edition history and How to Cite, and `CITATION.cff`, to 1.14.1, in lockstep. The Korean edition carries the same corrections in v0.3.9.
+
 ## v1.14.0 (2026-12-24)
 
 Minor release: Chapters 12, 13 and 18, on Michael Paik's rulings of 6, 8 and 15 December 2026 (KST). No chapter title changes. A further December release, as an exception to one release per repository per month, on his instruction of 24 December 2026 to run the January sweep early. The Korean edition does not carry these changes; two of them wait for its reviewer.

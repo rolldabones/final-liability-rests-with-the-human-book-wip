@@ -91,7 +91,7 @@ The glossary gives each defined or load-bearing term as the book states it, in t
 | **Satisficing** | They search until they find a solution that is good enough and stop. | Epilogue |
 | **Scope (first control)** | The first control is the boundary inside which the system is authorized to operate. | Chapter 6 |
 | **Scope limitation** | A restriction that arrives after acceptance is a scope limitation, which ends in a qualified conclusion, a disclaimer or withdrawal where that is permitted, unless an alternative procedure gives sufficient evidence. | Chapter 21 |
-| **Serious incident** | an incident or malfunctioning that directly or indirectly leads to the death of a person or serious harm to health | Appendix F |
+| **Serious incident** | an incident or malfunctioning that directly or indirectly leads to the death of a person or serious harm to health; a serious and irreversible disruption of the management or operation of critical infrastructure; the infringement of obligations under Union law intended to protect fundamental rights; or serious harm to property or the environment | Appendix F |
 | **Service Dossier** | A Service Dossier is the core proof unit of GRCnext™. | Appendix L |
 | **Services** | A service is an outcome delivered to customers, staff or partners. It is not a team and not a system. | Appendix L |
 | **Shadow AI** | Individual teams deploy AI tools, configure AI features in licensed software and build AI-assisted workflows without formal governance approval. | Chapter 14 |

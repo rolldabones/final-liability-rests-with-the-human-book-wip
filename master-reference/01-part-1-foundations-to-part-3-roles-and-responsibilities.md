@@ -15,7 +15,7 @@ Low-risk or experimental AI activities may be granted time-limited exceptions wh
 
 AI governance documents produced using this reference should be aligned to the following frameworks as applicable. Drafters should identify which frameworks are mandatory (by law or contract) and which are voluntary but material to the organization’s assurance posture.
 
-**EU AI Act (Regulation 2024/1689).** The primary binding AI regulation for organizations placing AI systems on the EU market or using AI systems to affect persons in the EU. Establishes a risk-based classification of AI systems (unacceptable risk, high risk, limited transparency risk and minimal risk), mandatory requirements for high-risk AI systems, obligations for providers and deployers and a framework for general-purpose AI models. Its obligations enter application in phases, with prohibited practices and AI literacy obligations first (Article 4 having been replaced by Regulation (EU) 2026/1744 with a duty to take measures to support the development of AI literacy, rather than to ensure a sufficient level of it), then general-purpose AI model obligations, then the full high-risk requirements. The phase-in schedule has been the subject of legislative adjustment and may be revised again, so this reference cites obligations by article rather than by date; drafters should verify the current application timeline against the primary source before relying on any specific date.
+**EU AI Act (Regulation 2024/1689).** The primary binding AI regulation for organizations that place AI systems on the EU market or put them into service there, for deployers established or located in the EU and for providers and deployers in third countries whose systems’ output is used in the EU (Article 2(1)). Establishes a risk-based classification of AI systems (unacceptable risk, high risk, limited transparency risk and minimal risk), mandatory requirements for high-risk AI systems, obligations for providers and deployers and a framework for general-purpose AI models. Its obligations enter application in phases, with prohibited practices and AI literacy obligations first (Article 4 having been replaced by Regulation (EU) 2026/1744 with a duty to take measures to support the development of AI literacy, rather than to ensure a sufficient level of it), then general-purpose AI model obligations, then the full high-risk requirements. The phase-in schedule has been the subject of legislative adjustment and may be revised again, so this reference cites obligations by article rather than by date; drafters should verify the current application timeline against the primary source before relying on any specific date.
 
 **NIST AI Risk Management Framework (AI RMF 1.0).** A voluntary US framework organized around four core functions: GOVERN, MAP, MEASURE and MANAGE. Provides a structured approach to AI risk identification, assessment and treatment. Its TEVV (Test, Evaluation, Validation and Verification) methodology is incorporated in Part 5 of this reference. Widely referenced in US federal procurement and increasingly in commercial AI assurance.
 
@@ -63,7 +63,7 @@ The definitions of AI Incident, Near-Miss and AI Hazard in this reference are wo
 
 **AI Governance Lead.** The senior leader responsible for coordinating AI governance implementation across the organization, maintaining the policy framework, facilitating governance committees, overseeing incident response and reporting to executive leadership on AI governance matters. Functionally equivalent to the AI Officer role emerging in some jurisdictions.
 
-**Provider.** An organization that develops an AI system or GPAI model and places it on the market or puts it into service under its own name or trademark, whether for payment or free of charge. (EU AI Act Article 3(3).)
+**Provider.** An organization that develops an AI system or GPAI model, or has one developed, and places it on the market or puts it into service under its own name or trademark, whether for payment or free of charge. (EU AI Act Article 3(3).)
 
 **Deployer.** An organization that uses an AI system under its own authority, except where used for personal non-professional activity. (EU AI Act Article 3(4).) Most organizations acquiring third-party AI systems are deployers under the EU AI Act and carry specific obligations.
 
@@ -353,7 +353,7 @@ Advises on legal and regulatory requirements affecting AI systems. Evaluates thi
 
 ### 3.6 Data Protection Officer
 
-Oversees data privacy controls for AI systems and ensures compliance with applicable data protection regulations, including GDPR Article 22 obligations where AI is involved in automated decision-making affecting natural persons. Must be consulted on Data Protection Impact Assessments for AI systems processing personal data at scale or presenting elevated privacy risk. Coordinates with the Operational Committee on data handling matters.
+Oversees data privacy controls for AI systems and ensures compliance with applicable data protection regulations, including GDPR Article 22 obligations where AI is involved in automated decision-making affecting natural persons. Where designated, must be consulted on every Data Protection Impact Assessment (GDPR Article 35(2)). Coordinates with the Operational Committee on data handling matters.
 
 ### 3.7 Internal Audit
 

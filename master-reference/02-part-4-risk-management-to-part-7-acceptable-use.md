@@ -43,7 +43,7 @@ Systems that influence significant decisions, process personal or sensitive data
 
 Systems that make or substantially determine consequential decisions affecting rights, safety, financial standing or access to essential services. This includes systems operating autonomously in high-stakes contexts, processing highly sensitive data at scale, falling within regulatory high-risk designation or presenting significant potential for serious harm. Examples include recruitment screening, credit decisioning, healthcare diagnostics, law enforcement applications and autonomous agent systems with real-world action authority.
 
-**Minimum Governance Requirements:** All Medium Impact requirements. AI Governance Committee approval. Independent external validation before deployment. Comprehensive risk treatment plan. Documented human oversight arrangements with explicit oversight mode assignment (HITL, HOTL or HIC). Tested intervention and override procedures. Societal impact assessment. Post-deployment review at defined intervals. Periodic external audit. For EU AI Act high-risk systems, full compliance with Chapter III Section 2 requirements including conformity assessment, technical documentation (Annex IV), logging and record-keeping, transparency and instructions for use, human oversight measures and accuracy, robustness and cybersecurity requirements.
+**Minimum Governance Requirements:** All Medium Impact requirements. AI Governance Committee approval. Independent external validation before deployment. Comprehensive risk treatment plan. Documented human oversight arrangements with explicit oversight mode assignment (HITL, HOTL or HIC). Tested intervention and override procedures. Societal impact assessment. Post-deployment review at defined intervals. Periodic external audit. For EU AI Act high-risk systems, a completed conformity assessment (Article 43) and full compliance with the Chapter III, Section 2 requirements. Those requirements include technical documentation (Annex IV), logging and record-keeping, transparency and instructions for use, human oversight measures and accuracy, robustness and cybersecurity.
 
 #### Prohibited Uses
 
@@ -53,7 +53,7 @@ The organization will not deploy AI that violates applicable laws, makes fully a
 
 - AI systems that exploit vulnerabilities of specific groups based on age, disability or social or economic situation.
 
-- Social scoring systems that evaluate or classify natural persons based on social behavior or inferred personal characteristics in ways that cause unjustified or disproportionate harm.
+- Social scoring systems that evaluate or classify natural persons based on social behavior or personal characteristics where the score leads to detrimental treatment that is unjustified or disproportionate, or that occurs in a social context unrelated to the one the data came from.
 
 - Real-time remote biometric identification systems in publicly accessible spaces for law enforcement purposes, except in the limited circumstances permitted by applicable law.
 
@@ -63,7 +63,7 @@ The organization will not deploy AI that violates applicable laws, makes fully a
 
 - AI systems that create or expand facial recognition databases through untargeted scraping.
 
-- AI systems intended to be used for individual criminal risk assessment based solely on profiling.
+- AI systems intended to be used for individual criminal risk assessment based solely on profiling or on assessing personality traits and characteristics.
 
 - AI systems that generate or manipulate realistic images, video, audio or similar material depicting an identifiable natural person's intimate parts, or an identifiable natural person engaged in sexually explicit activity, without that person's freely-given, specific, informed, unambiguous and explicit consent (Article 5(1)(ba), inserted by Regulation (EU) 2026/1744). The provider-side prohibition is scoped by Article 5(1a)(a) and the deployer-side prohibition by Article 5(1a)(b); Article 5(1b) excludes manipulation that does not increase exposure of depicted intimate parts or alter the nature of depicted sexually explicit activity.
 
@@ -401,7 +401,7 @@ Deployed AI systems must be subject to ongoing post-market surveillance to ident
 
 - Periodic formal review of the system’s continued fitness for purpose and compliance.
 
-For EU AI Act high-risk AI systems, post-market surveillance must be conducted in accordance with Article 72 and must include reporting of serious incidents and malfunctions to relevant market surveillance authorities.
+For EU AI Act high-risk AI systems, the provider conducts post-market monitoring in accordance with Article 72 and reports serious incidents under Article 73 (see Part 8.3).
 
 ### 6.7 Quality Management System
 
@@ -433,7 +433,7 @@ Where an organization is both a provider and a deployer of the same AI system (f
 
 ### 6.8 EU Database Registration
 
-Providers of high-risk AI systems listed in EU AI Act Annex III must register themselves and their systems in the EU database established under Article 71 before placing those systems on the market or putting them into service. Deployers that are public authorities, Union institutions, bodies, offices or agencies (or persons acting on their behalf) must also register themselves, select the system and register their use of it in the same database before putting it into service. Private sector deployers do not have a general obligation to register their use of acquired high-risk AI systems in the EU database, though registration by the provider is a prerequisite for lawful deployment.
+Providers of high-risk AI systems listed in EU AI Act Annex III, other than the critical infrastructure systems in point 2, must register themselves and their systems in the EU database established under Article 71 before placing those systems on the market or putting them into service. Deployers that are public authorities, Union institutions, bodies, offices or agencies (or persons acting on their behalf) must also register themselves, select the system and register their use of it in the same database before putting it into service or using it, with the same exception. Point 2 systems are registered at national level (Article 49(5)). A provider that has concluded under Article 6(3) that its Annex III system is not high-risk must still register it (Article 49(2)). Private sector deployers do not have a general obligation to register their use of acquired high-risk AI systems in the EU database. A public authority deployer may not use a system that has not been registered (Article 26(8)).
 
 Registration is a mandatory pre-market step, not a post-deployment formality. The AI inventory maintained under Part 14 of this reference should record EU database registration status and registration identifiers as mandatory fields for all High Impact systems that fall within Annex III scope.
 

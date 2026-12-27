@@ -27,7 +27,7 @@ Incident management must define severity levels and corresponding response requi
 
 Where an AI incident may trigger mandatory notification obligations under applicable law, Legal and Compliance must be involved immediately. Relevant notification obligations include:
 
-- **EU AI Act Article 73.** Providers and, where applicable, deployers of high-risk AI systems must notify the relevant national market surveillance authority of any serious incident. Notification timelines are tiered by incident type and are measured in calendar days, not working days:
+- **EU AI Act Article 73.** Providers of high-risk AI systems must report any serious incident to the market surveillance authority of the Member State where it occurred, or to the AI Office where the system is within its competence (Article 75(1a)). A deployer that identifies a serious incident immediately informs first the provider, then the importer or distributor and the market surveillance authorities; Article 73 applies to the deployer, mutatis mutandis, where it cannot reach the provider (Article 26(5)). Notification timelines are tiered by incident type and are measured in calendar days, not working days:
 
 - **Standard serious incidents:** Not later than 15 calendar days after the provider or deployer becomes aware of the incident. (Article 73(2).)
 
@@ -35,7 +35,7 @@ Where an AI incident may trigger mandatory notification obligations under applic
 
 - **Death of a person:** Not later than 10 calendar days after awareness. (Article 73(4).) In all three tiers, the report must be made immediately after a causal link (or reasonable likelihood of a causal link) between the AI system and the incident is established. An initial incomplete report is permitted, followed by a complete report.
 
-- **GDPR Article 33.** Personal data breaches must be notified to the supervisory authority within 72 hours of becoming aware.
+- **GDPR Article 33.** Personal data breaches must be notified to the supervisory authority without undue delay and, where feasible, within 72 hours of becoming aware, unless the breach is unlikely to result in a risk to the rights and freedoms of natural persons.
 
 - **Sector-specific requirements.** Financial services, healthcare and critical infrastructure sectors may have additional incident notification obligations. Legal and Compliance must maintain a current registry of applicable notification requirements.
 
@@ -177,11 +177,11 @@ System Owners are responsible for ongoing oversight of third-party AI systems, i
 
 ### 10.5 Supply Chain: When a Deployer Becomes a Provider
 
-EU AI Act Article 25 addresses the allocation of responsibilities along the AI value chain. This provision has significant practical consequences for organizations that modify, integrate or extend third-party AI systems. Any organization that substantively modifies a high-risk AI system is treated as a provider under the Act and must fulfill the full provider obligation stack.
+EU AI Act Article 25 addresses the allocation of responsibilities along the AI value chain. This provision has significant practical consequences for organizations that modify, integrate or extend third-party AI systems. Any organization that makes a substantial modification (Article 3(23)) to a high-risk AI system that remains high-risk is considered a provider of it and is subject to the provider obligations in Article 16.
 
-A deployer becomes a provider when it: places a high-risk AI system on the market or puts it into service under its own name or trademark; makes a substantial modification to a high-risk AI system already on the market; or changes the intended purpose of a system in a way that brings it within the scope of high-risk designation.
+A deployer becomes a provider when it: puts its name or trademark on a high-risk AI system already placed on the market or put into service (Article 25(1)(a)); makes a substantial modification to such a system so that it remains high-risk (Article 25(1)(b)); or changes the intended purpose of a system that was not high-risk so that it becomes high-risk (Article 25(1)(c)).
 
-**Governance implications.** Organizations must assess, before any modification or integration activity, whether that activity crosses the provider threshold. The assessment must be documented. Modifications that are considered substantial include: retraining on new data that materially changes performance or scope; integrating the system into a new use case that differs from the original intended purpose; extending outputs to affect new categories of persons; or materially altering the human oversight configuration.
+**Governance implications.** Organizations must assess, before any modification or integration activity, whether that activity crosses the provider threshold. The assessment must be documented. The test is Article 3(23): a change the provider did not foresee or plan in the initial conformity assessment that affects compliance with Chapter III, Section 2 or modifies the assessed intended purpose. For a system that continues to learn after it is placed on the market or put into service, changes the provider predetermined at that assessment and recorded in the technical documentation are not substantial (Article 43(4)). Changes to assess against that test include: retraining on new data that materially changes performance or scope; integrating the system into a new use case that differs from the original intended purpose; extending outputs to affect new categories of persons; or materially altering the human oversight configuration.
 
 **Contractual implications.** Where the organization’s position in the value chain is as a deployer integrating a provider’s system, contracts with AI providers must address: what modifications the deployer is and is not permitted to make; which party assumes provider obligations if a modification is made; and what information the provider will supply to enable the deployer to meet its own deployer obligations under Article 26.
 
@@ -231,7 +231,7 @@ Organizations operating AI systems across multiple jurisdictions must maintain a
 
 **Key cross-border considerations:**
 
-*EU AI Act.* Applies to providers placing AI systems on the EU market and deployers using AI systems to affect persons in the EU, regardless of where the provider or deployer is established. Extraterritorial in practical effect.
+*EU AI Act.* Applies to providers placing AI systems on the EU market or putting them into service there, wherever they are established; to deployers established or located in the EU; and to providers and deployers in third countries where the system’s output is used in the EU (Article 2(1)(a) to (c)). Extraterritorial in practical effect.
 
 *GDPR and EU data protection law.* Applies to processing of personal data of EU data subjects. GDPR Article 22 creates specific obligations around solely automated decision-making with significant effects on individuals. DPIAs are required under GDPR Article 35 for high-risk processing activities, which typically include large-scale AI applications.
 
