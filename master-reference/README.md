@@ -4,10 +4,10 @@ Derived from [AI_GRC_Master_Reference_v7_16.md](../AI_GRC_Master_Reference_v7_16
 
 | Part | Title | Size (KB) |
 |---|---|---|
-| 1 | [AI GRC Master Reference File: Version 7.16 to PART 0: QUICK START FOR DRAFTERS](00-ai-grc-master-reference-file-version-7-16-to-part-0-quick.md) | 50 |
+| 1 | [AI GRC Master Reference File: Version 7.16 to PART 0: QUICK START FOR DRAFTERS](00-ai-grc-master-reference-file-version-7-16-to-part-0-quick.md) | 52 |
 | 2 | [AI GRC Master Reference File: Version 7.16 · PART 1: FOUNDATIONS to PART 3: ROLES AND RESPONSIBILITIES](01-part-1-foundations-to-part-3-roles-and-responsibilities.md) | 50 |
 | 3 | [AI GRC Master Reference File: Version 7.16 · PART 4: RISK MANAGEMENT to PART 7: ACCEPTABLE USE](02-part-4-risk-management-to-part-7-acceptable-use.md) | 56 |
-| 4 | [AI GRC Master Reference File: Version 7.16 · PART 8: INCIDENT MANAGEMENT to PART 18: GOVERNANCE DOCUMENT HIERARCHY AND REVIEW](03-part-8-incident-management-to-part-18-governance-document.md) | 57 |
+| 4 | [AI GRC Master Reference File: Version 7.16 · PART 8: INCIDENT MANAGEMENT to PART 18: GOVERNANCE DOCUMENT HIERARCHY AND REVIEW](03-part-8-incident-management-to-part-18-governance-document.md) | 58 |
 | 5 | [AI GRC Master Reference File: Version 7.16 · PART 19: EU AI ACT OBLIGATIONS BY ACTOR TYPE to APPENDIX G: ISO/IEC 42001:2023 ANNEX A CONTROLS MAP](04-part-19-eu-ai-act-obligations-by-actor-type-to-appendix-g.md) | 58 |
 | 6 | [AI GRC Master Reference File: Version 7.16 · APPENDIX H: REFERENCE WORKS AND STANDARDS PROFILES](05-appendix-h-reference-works-and-standards-profiles.md) | 18 |
 

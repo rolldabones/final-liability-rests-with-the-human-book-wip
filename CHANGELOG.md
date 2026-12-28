@@ -2,6 +2,14 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v1.14.3 (2026-12-28)
+
+Patch release, on Michael Paik's instruction of 28 December 2026 (KST). It corrects how the two appendix instruments state the Colorado enforcement stay. A further December release, on the same instruction. Docket of *X.AI LLC v. Weiser* read in a browser on 28 December 2026 (KST), as last updated 24 December 2026.
+
+- **Appendix J, `AI_GRC_Master_Reference_v7_16.md`, item C6 and two entries of Part 12:** dated notes say that the case ended in December 2026 and that whether the stay survives is Unknown. The Part 12 note adds the Attorney General's letter of 11 December 2026, read by fetch. The dated text is left as it was. Source of record and reading parts changed together; the banner and the correction note say so.
+- **Appendix I, `AI_Audit_Due_Diligence_Checklist_v5_5.md`, ID 1.28:** the check no longer points to the stay as if in force. The version, the question count and the IDs do not change.
+- **Not changed:** the Korean edition, whose text goes to its reviewer first. README and `CITATION.cff` to v1.14.3.
+
 ## v1.14.2 (2026-12-28)
 
 Patch release, after a second reading of the day's earlier release, on Michael Paik's instruction of 28 December 2026 (KST). Corrections only. A further December release, on the same instruction.
