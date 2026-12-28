@@ -2,6 +2,14 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v1.14.2 (2026-12-28)
+
+Patch release, after a second reading of the day's earlier release, on Michael Paik's instruction of 28 December 2026 (KST). Corrections only. A further December release, on the same instruction.
+
+- **Appendix I, `AI_Audit_Due_Diligence_Checklist_v5_5.md`, question 2.14:** the check asks about affected persons, as the question has since v1.14.1, and no longer about users.
+- **Chapter 3:** the United States is identified as a plaintiff by intervention in *X.AI LLC v. Weiser*, so that its notice of dismissal makes sense. File of record and reading part changed together.
+- **README:** the Board Reading Guide quotes the book as at v1.12.1 apart from its corrected briefs for Chapters 15 and 16. README and `CITATION.cff` to v1.14.2.
+
 ## v1.14.1 (2026-12-28)
 
 Patch release, on Michael Paik's instruction and rulings of 28 December 2026 (KST): statements of law are corrected in the manuscript and in both appendix instruments. No doctrine, chapter title or argument changes. A further December release, on his instruction of the same day. Read on 28 December 2026 at the Publications Office of the European Union: Regulation (EU) 2024/1689, consolidated text of 27 July 2026, and Regulation (EU) 2016/679.
