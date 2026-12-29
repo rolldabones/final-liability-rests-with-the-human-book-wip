@@ -2,6 +2,14 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README and this file version in lockstep; prior versions are superseded, never silently overwritten.
 
+## v1.14.4 (2026-12-29)
+
+Patch release, a same-day correction to statements of law, on Michael Paik's ruling of 29 December 2026 (KST). A further December release, for that reason. No doctrine, chapter title or argument changes.
+
+- **Appendix J, `AI_GRC_Master_Reference_v7_16.md`, Part 12, corrected in place:** the Korean domestic representative has the functions that Article 36(1) of the AI Framework Act lists, and is not a contact point for investigations. Utah's disclosure duties sit in Utah Code Title 13, Chapter 77, and also reach consumer transactions. The version does not move; the banner and a correction note say so. Source of record and reading parts changed together.
+- **Chapter 3 and Appendix J, item C6 and Part 12:** the annual report under Colorado HB 26-1263 starts on 1 July 2027, and not with the other dated duties on 1 January.
+- **Not changed:** the Korean edition, whose text goes to its reviewer first. README and `CITATION.cff` to v1.14.4.
+
 ## v1.14.3 (2026-12-28)
 
 Patch release, on Michael Paik's instruction of 28 December 2026 (KST). It corrects how the two appendix instruments state the Colorado enforcement stay. A further December release, on the same instruction. Docket of *X.AI LLC v. Weiser* read in a browser on 28 December 2026 (KST), as last updated 24 December 2026.
